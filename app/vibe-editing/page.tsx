@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     url: 'https://www.iaparafilmmakers.es/vibe-editing',
     images: [
       {
-        url: '/og-vibe-editing.png',
+        url: '/og-vibe-editing.webp',
         width: 1200,
         height: 630,
         alt: 'Delega la edición. Sin contratar a nadie. Aprende con Alberto Martín · DaVinci + ChatGPT',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: 'Aprende vibe editing con DaVinci y ChatGPT',
     description:
       'Delega la edición sin contratar a nadie: sesiones y acompañamiento mensual con DaVinci Resolve y ChatGPT.',
-    images: ['/og-vibe-editing.png'],
+    images: ['/og-vibe-editing.webp'],
   },
 };
 
