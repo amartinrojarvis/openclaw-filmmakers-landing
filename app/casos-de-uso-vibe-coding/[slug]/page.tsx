@@ -10,7 +10,7 @@ import { SaveCasoControl } from '../save-caso';
 
 const BOOKING_HREF = '/#sesion';
 const SITE = 'https://www.iaparafilmmakers.es';
-const SHARE_IMAGE = '/social-preview-asesoria-v3.png';
+const SHARE_IMAGE = '/social-preview-asesoria-v3.webp';
 
 function casoTitle(caso: Caso): string {
   const full = `${caso.t} con IA · ${caso.plano}`;
