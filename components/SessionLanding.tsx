@@ -686,7 +686,7 @@ export function SessionLanding({ remainingSlots }: { remainingSlots: number | nu
             <article className="lg:mt-20">
               <a href="/amspace" className="group block" aria-label="Abrir la web de AMSpace">
                 <figure className="relative overflow-hidden border border-[#171612]/60 bg-[#171612]">
-                  <Image src="/amspace/escritorio-mosaico.png" alt="Escritorio de macOS con tres ventanas y el indicador de Spaces de AMSpace en la barra de menús" width={1672} height={941} className="aspect-[16/9] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.015]" />
+                  <Image src="/amspace/escritorio-mosaico.webp" alt="Escritorio de macOS con tres ventanas y el indicador de Spaces de AMSpace en la barra de menús" width={1672} height={941} className="aspect-[16/9] w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.015]" />
                   <figcaption className="absolute left-0 top-0 border-b border-r border-[#ff5a2a] bg-[#171612] px-4 py-3 font-mono text-[9px] font-bold uppercase tracking-[0.18em] text-[#ff5a2a]">Lab 02 · Nativa en Rust</figcaption>
                 </figure>
               </a>
