@@ -1,0 +1,1482 @@
+LA PRIMERA ESTRELLA  ·  SALAMANCA 2026
+Idea y dirección de Alberto Martín · @amartinro · IA para Filmmakers
+https://www.iaparafilmmakers.es/la-primera-estrella
+
+Recreación artística 3D de Salamanca. Las proporciones y la ruta se adaptaron al vuelo.
+Música «Lutier’s Carol (Instrumental)», Clejan, con licencia de Audiio para el proyecto.
+La descarga de imágenes no incluye derechos de reutilización de la banda sonora.
+Las adaptaciones de fotografías CC BY-SA conservan las licencias indicadas junto a sus fuentes. La música no está incluida en esas licencias.
+https://creativecommons.org/licenses/by-sa/4.0/
+La fotografía del Ayuntamiento del comparador es de Aly Jentges. El relieve, la proyección y las vistas de revisión derivan del conjunto de fotografías documentadas en el índice.
+Obra derivada de PNOA LiDAR 2019 y PNOA 2023 · CC BY 4.0 scne.es.
+
+FUENTES Y NOTAS DE PRODUCCIÓN
+Las referencias a revisiones, archivos de trabajo y tiempos parciales corresponden a las etapas de producción. La película terminada dura 96 s.
+
+
+Ocho botones charros de luz alternan con las estrellas y los copos de las guirnaldas. El primer botón aparece en el recorrido hacia el Patio de Escuelas. Dos enmarcan la portada de la Universidad, uno cuelga ante la Casa de las Conchas y cuatro acompañan el descenso por la Rúa Mayor. Siguen en su sitio la estrella que guía la cámara y la que corona el árbol.
+
+El dibujo en tres dimensiones está hecho específicamente para la película. Cada botón reúne 1.971 puntos de luz. Una esfera central se rodea de ocho esferas más pequeñas, hilos dorados y dos aros. La joyería, la colocación y el color del alumbrado son una interpretación artística. Las siguientes fuentes se consultaron como referencias de diseño. Sus imágenes no se han insertado en el vídeo.
+
+La Crisálida · Botones charro, diferentes tamaños
+https://mercerialacrisalida.es/products/botones-charro
+Noticias de Salamanca · Botón Charro
+https://noticiassalamanca.com/historia/boton-charro/
+Museo Lázaro Galdiano · Botón de filigrana, inventario 00771
+https://ceres.mcu.es/pages/Main?idt=131751&inventary=00771&museum=MLGM&table=FMUS
+
+La piedra queda casi a contraluz hasta que recibe la primera onda de luz. La exposición se calcula por superficie. Se conservan el fondo del cielo, el empedrado, el vuelo, las personas y el brillo de las luces fijas. Cada partícula de las espirales se desprende y se extingue en un intervalo aproximado de 0,88 a 1,30 s. La cola de la estrella también se apaga de forma progresiva.
+
+
+
+
+FICHA DE LA PELÍCULA
+
+La ciudad es una recreación artística. La cámara, la decoración, las distancias, las personas y el paso de la piedra a la luz se han diseñado para esta pieza. La geometría respeta las referencias hasta donde llega la documentación disponible. Se han completado caras ocultas y se han condensado los espacios entre monumentos.
+
+CAMBIOS DE LA REVISIÓN 11
+
+La punta del pináculo derecho de la Fachada Rica estaba desplazada hacia el centro de la portada por la perspectiva de la foto. Se ha corregido su eje en la malla, se han recalculado las normales, la visibilidad y los puntos luminosos de la portada. Las proporciones se estiman a partir de las fotos del proyecto. Las medidas del modelo son escénicas.
+
+La fuente de luz viaja con la estrella. Un pase de profundidad desde la propia estrella determina la visibilidad de los relieves de los monumentos. La iluminación puntual de la piedra y el contorno de los peatones varían con su posición. Se ha añadido contacto dinámico con el pavimento, junto con una proyección simplificada de las sombras de las personas. El fondo incorpora el relieve simplificado que se prolonga tras los tejados existentes. Las ventanas encendidas se han interpretado para la animación.
+Obra derivada de PNOA LiDAR 2019, segunda cobertura, Castilla y León. CC BY 4.0 scne.es
+https://creativecommons.org/licenses/by/4.0/
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4538-ORT-CLR-RGBI.laz
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4540-ORT-CLR-RGBI.laz
+
+CIELO, PIEDRA Y LUZ
+
+Qwantani Dusk 1 (Pure Sky) · Poly Haven · CC0
+Fotografía de Greg Zaal y procesado de Jarod Guest. Se usó el entorno fotográfico HDR de 4.096 × 2.048 con exposición y color adaptados al anochecer. La placa de cielo procede de un entorno de iluminación externo y no documenta Salamanca.
+https://polyhaven.com/a/qwantani_dusk_1_puresky
+https://creativecommons.org/publicdomain/zero/1.0/
+
+La iluminación y la respuesta a la humedad del puente se individualizaron sobre las 7.493 piezas conexas del modelo. La luz de los edificios se calculó con los cinco atlas y un mapa de alturas de 2.304 × 2.432 que recoge cubiertas y edificios próximos. Se amplió la densidad de luz en los perfiles y el relieve, hasta alcanzar 5.184.000 muestras 3D. Las fachadas de apoyo reutilizan ocho paños fotográficos con luces de interior interpretadas.
+
+En esta revisión, la torre del reloj es el eje de la salida del puente. El primer encendido de la Catedral se propaga desde el reloj. El cuerpo del reloj, el escudo y el aparejo circundante proceden de una vista rectificada de la Catedral de Salamanca por Zarateman. Se adaptaron la perspectiva, los tonos, la nitidez y el emplazamiento en el atlas UV, manteniendo la licencia CC BY-SA 3.0 para el material adaptado.
+Zarateman · Salamanca, Catedral Nueva, nocturno 17
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva,_nocturno_17.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Se calculó la visibilidad de cielo y suelo en 68 direcciones para las fachadas. Las luces de calle son estimadas para la escena. El paseo, las calles y la Plaza tienen piedra mate. El río y el interior húmedo del puente conservan el brillo. Los ocho paños de fachada del entorno y las cubiertas no corresponden a un inventario puerta a puerta. Se incluyen a continuación las fuentes y los cambios.
+
+La frase y el nombre de usuario son dibujos originales. La firma de Alberto Martín es una interpretación caligráfica diseñada para la película. Las tres líneas nacen de 59 trazos animados individualmente.
+
+
+LUCERO 10 · FACHADAS Y CUBIERTAS DEL ENTORNO
+
+La Rúa y el horizonte urbano mantienen la geometría y los límites de las revisiones anteriores. Se combinan ocho paños fotográficos de Salamanca, el color y los detalles de una ortofoto del centro, la oclusión ambiental de la malla, las tejas de terracota y una interpretación de la iluminación local nocturna. Hay faroles y algunos interiores con luz antes del encendido navideño.
+
+Cenital.jpg
+Obra derivada de PNOA 2023 CC-BY 4.0 scne.es
+Instituto Geográfico Nacional y Sistema Cartográfico Nacional. Servicio WMS PNOA Máxima Actualidad. EPSG 25830, recorte 275538, 4537926 a 275941, 4538333. El servidor identifica la ortofoto de la zona central como julio de 2023, con resolución de 0,25 m por píxel. PNOA.url conserva la consulta de imagen y Proveniencia.txt la consulta de metadatos. La imagen se ha girado y reproyectado a las coordenadas del levantamiento del proyecto. El material aprovecha el color y la variación de detalle de esta ortofoto sobre los faldones. La escena está adaptada al vuelo, con lo que la coincidencia entre relieve, ortofoto y edificios es aproximada.
+https://pnoa.ign.es/web/portal/pnoa-imagen/ortofotos-pnoa-maxima-actualidad
+https://creativecommons.org/licenses/by/4.0/
+
+Panos.png
+Atlas de ocho paños de 1.024 × 1.024. Las fotografías originales de Wikimedia Commons se han rectificado, recortado y ajustado en color y contraste. El canal alfa contiene la máscara de zonas luminosas. Algunas regiones obstruidas se cubrieron repitiendo fragmentos de la misma fotografía. Se conservan las licencias y créditos de los paños. Los paños adaptados a partir de material CC BY-SA 4.0 se mantienen bajo CC BY-SA 4.0.
+
+Paños 0, 1 y 6. Nicolas Vigier, dominio público CC0
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849037574262%29.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Paño 2. Sergei Gussev, CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520933057%29.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Paño 3. Raúl Hernández González, CC BY 2.0
+https://commons.wikimedia.org/wiki/File:La_Rua_y_la_Catedral_%282377876155%29.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Paños 4 y 5. Emilio J. Rodríguez Posada, CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Salamanca_en_octubre_de_2022_86.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Paño 7. katiebordner, CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Salamanca_%284851984016%29.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Horizonte.png conserva el campo de altura y exposición descrito en Lucero9/Entorno9/Notas.txt, con las atribuciones del levantamiento previo. Las muestras de tejas y arenisca proceden de Poly Haven, CC0.
+https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/a/sandstone_blocks_04
+
+Los paños auxiliares varían entre edificios y se reutilizan. Su ubicación es escénica y los interiores no se han inventariado individualmente. Las ventanas y aleros se refuerzan mediante el material. La cara oeste de Escuelas Mayores y los propios monumentos se gestionan por separado.
+
+
+La primera estrella · Suelos del casco histórico
+Salamanca, 12 de diciembre de 2026
+
+El pase proyecta piedra mate en todo el suelo del casco histórico. La base toma el aparejo de losas transversales y juntas finas de la zona monumental. En la Rúa Mayor hay piezas de formato pequeño, cintas de piedra oscura, aceras de losas más amplias, pequeñas rejillas y bandas transversales. En la Plaza Mayor se distingue el centro de losas claras de una banda exterior con adoquines. La iluminación incluye el paso directo de la estrella, el ambiente nocturno, la luz difusa del arbolado y las guirnaldas, el encendido de portadas y el resplandor de los escaparates. El pase no usa reflexiones en el suelo seco.
+
+La orilla tiene una línea irregular, piedras, zonas umbrías de limo y un borde de transición al paseo. El Tormes conserva el cálculo de ondas y reflejos de V9 hasta el contacto con la orilla. Las medidas y la posición de los bordes son aproximaciones para el plano secuencia y la disposición condensada de los edificios. La ribera no es una restitución topográfica.
+
+El script suelo.py aplica piedra(s) al texto de Lucero9/paleta.py. Al dibujar el suelo, las unidades de textura 4 y 5 cargan cimientos.png y adoquin.png. Las unidades 10 a 13 conservan los mapas originales de losas, normales y contacto de peatones. Las superficies se muestrean con mipmaps, filtrado anisotrópico y gradientes espaciales. La anchura visual de las juntas se filtra en función de su huella en imagen.
+
+Texturas de superficie CC0
+
+Charlotte Baglioni, Cobblestone Pavement, Poly Haven, https://polyhaven.com/a/cobblestone_pavement
+Dimitrios Savva, Rectangular Paving, Poly Haven, https://polyhaven.com/a/rectangular_paving
+Declaración CC0 de Poly Haven, https://polyhaven.com/license
+
+El archivo de estudio conserva dos juegos CC0 alternativos, Granite Tile 02 y Slab Tiles, sin aplicar en esta versión.
+https://polyhaven.com/a/granite_tile_02
+https://polyhaven.com/a/slab_tiles
+
+Fotografías consultadas como referencias de disposición y color, sin incorporar sus imágenes a la película
+Ángeles Rebollo, Rúa Mayor, Salamanca RTV al Día, https://salamancartvaldia.es/noticia/2024-06-10-la-vida-empieza-cada-dia-348068
+Radio Salamanca, Cadena SER, https://cadenaser.com/castillayleon/2023/06/21/la-rua-mayor-de-salamanca-cortada-para-peatones-y-vehiculos-este-jueves-entre-jesus-y-felipe-espino-radio-salamanca/
+Vista aérea de la Plaza Mayor, Fascinating Spain, https://www.fascinatingspain.com/articulo/what-to-see-in-castile-and-leon/spain-most-beautiful-town-square-travel-madrid/20260107174335073694.html
+Vista aérea de la Plaza Mayor, Civitatis, https://www.civitatis.com/en/salamanca/hot-air-balloon/
+
+
+SONIDO
+La campanilla del tema original presenta la estrella. El arpa recoge sus cuatro notas y da paso a las cuerdas. Los violines y los violonchelos sostienen la frase, ascienden con la rúbrica y descansan en mi menor cuando termina la firma. La última campanilla procede de la grabación de Clejan. Su eco y la reverberación de las cuerdas se disuelven en los últimos segundos.
+
+TIEMPOS
+
+ 79,70 s   Último acento de la plaza.
+ 80,12 s   Entrada progresiva de las cuerdas bajo la cola de la mezcla anterior.
+ 82,40 s   Encendido de la estrella.
+ 83,00 s   Despegue con aire estéreo y arpa ascendente.
+ 85,65 s   Primer trazo de «Que nada apague tu luz.».
+ 88,97 s   Luz del punto final.
+ 89,02 s   Descenso hacia la firma.
+ 89,38 s   Primer trazo de «Alberto Martín».
+ 91,57 s   Acento de la í y preparación del remate.
+ 91,96 s   Resolución de la firma con arpa, cuerdas y grave en mi.
+ 92,18 s   Escritura de «@amartinro».
+ 93,25 s   Última letra.
+ 93,32 s   Destello y dispersión del cristal.
+ 96,00 s   Fin de la cola.
+
+El sonido de escritura se calcula desde Lucero8/Caligrafia/trazos.json. La posición horizontal controla el panorama. La inclinación vertical, la velocidad y el grosor de la pluma modulan el timbre y la presión del roce. Se atenúa entre los trazos. Los pequeños destellos se reparten entre los giros del dibujo. Pruebas/Gestos.csv enumera los 33 trazos de la frase, los 7 de la firma y los 19 del usuario.
+
+FUENTES
+
+
+Se han utilizado 30 grabaciones de notas individuales de la librería VSCO 2 Community Edition de Versilian Studios para interpretar la nueva coda. La licencia CC0 1.0 consta en Musica/VSCO/LICENSE. Pruebas/Muestras.txt detalla los archivos. Referencia del proyecto en https://github.com/sgossner/VSCO-2-CE
+
+El aire, los roces, los cristales, las reflexiones y el refuerzo grave del nuevo final se generan en mezcla.py y escritura.py.
+
+
+ARCHIVO DE FUENTES DE LAS REVISIONES PREVIAS
+
+REFERENCIAS AL ALUMBRADO
+Programa Salamanca es Navidad 2026–2027
+https://www.salamanca.com/wp-content/uploads/2026/11/Programa-Salamanca-es-Navidad-2026-2027.pdf#page=2
+https://www.salamanca24horas.com/local/navidad-salamanca-programacion-completa-donde-encontrar-principales-adornos-e-iluminaciones
+
+
+CATEDRAL NUEVA DE SALAMANCA  /  CAUCE 7
+12 de diciembre de 2026
+
+Catedral.npz y Catedral.png forman una pareja. Malla con 904.928 vértices y 1.679.058 triángulos. Atributos v, N y uv en float32 y triángulos f en int32. Atlas RGBA de 5.376 por 4.096 sin recortes de silueta. No aplicar el oscurecimiento en los bordes de UV de versiones antiguas. Regenerar las partículas sobre la pareja actual. El color de la piedra ya incluye una compensación de luminosidad entre fotografías.
+
+El modelo ocupa x −47,74 a 50,58 e y 97,02 a 136,49, con el suelo de la escena en z 0. El cimborrio está centrado en (−7,65, 116,75) y la torre del reloj en (43,13, 117,13). La punta de la aguja llega a z 68,33. La profundidad del conjunto se amplía de 4,5 a 39,5 unidades de escena.
+
+Reconstrucción de la envolvente para la ruta de cámara. Se rectificaron por tramos la portada norte y la de Ramos, las zonas de tracería y ventanas, los cuerpos con campanas y el reloj. Los lados continúan con tres alturas de muros, faldones, arbotantes curvos, pináculos, cubiertas y contrafuertes. La cúpula lleva nervios, tambor con pilastras, torrecillas, balaustrada, linterna y remate. El volumen independiente de la torre incorpora los cuerpos de campanas, las torrecillas de las esquinas, un remate octogonal, linterna, aguja y cruz.
+
+Los originales no cubren la planta completa al mismo nivel de detalle. Se reconstruyeron por correspondencia sectores ocultos tras peatones, árboles y farolas, incluida una parte de la portada de Anaya. Las crujías, contrafuertes y remates usan módulos repetidos. Los laterales y las zonas traseras que quedan fuera de cámara se cierran con geometría simplificada. La posición relativa entre campanario y nave se adaptó al escenario del vuelo. Faltan referencias métricas y no se reproduce el interior. El detalle de las superficies combina fotografía y estimación de relieve. El archivo sirve para representación visual, con componentes superpuestos, no para levantamientos de conservación ni fabricación.
+
+Controles sin efectos ni iluminación de la película en frontal.jpg, modelado.jpg y vuelo.jpg. La hoja de vuelo usa diez fotogramas de Cauce7/camara.npy a 50 fps.
+
+Créditos de las fotografías de detalle y alzado empleadas en las zonas mapeadas. Todas proceden de Wikimedia Commons. Se han recortado y rectificado, ajustando color, contraste, distribución y escala. Algunas regiones se han repetido o reconstruido mediante simetría. Las licencias de los originales se indican junto a cada autor. Mantener los créditos y las condiciones de las adaptaciones.
+
+Cat009
+manuelfouce & anaramos
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_%2825746574908%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cat038
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca22.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat042
+Wolf Gang
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva%2C_Salamanca_-_55503515847.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+w0_9
+Wolf Gang
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca_noche.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+Cam033
+liakada-web
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_-_54012103857.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam097
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520887777%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam138
+PMRMaeyaert
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Catedral_Nueva-PM_16870.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cat041
+Björn S.
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Santa_Mar%C3%ADa_del_Asedio_-_panoramio_%2815%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+w0_62
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_nocturno_07.jpg
+https://creativecommons.org/licenses/by/3.0/deed.en
+
+Sur046
+Ben Bender
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Spain_-_panoramio_%2838%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Referencias auxiliares de profundidad y proporción
+
+Cam006
+Alexkom000
+https://commons.wikimedia.org/wiki/File:2026-05-27_View_from_Church_of_la_Clerec%C3%ADa%2C_Salamanca_2.jpg
+https://creativecommons.org/licenses/by/4.0
+
+w0_82
+LBM1948
+https://commons.wikimedia.org/wiki/File:Salamanca_noche_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+Cat004
+xiquinhosilva from Cacau
+https://commons.wikimedia.org/wiki/File:68374-Salamanca_%2849093520276%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cat012
+Coralma*
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_a1.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat079
+Xosema
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva_-_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cam103
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849555632516%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam040
+Tamorlan
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca_Fachada_Exterior_44.jpg
+https://creativecommons.org/licenses/by/3.0
+
+Materiales de Poly Haven, CC0
+Sandstone Blocks 04
+https://polyhaven.com/a/sandstone_blocks_04
+Clay Roof Tiles 02
+https://polyhaven.com/a/clay_roof_tiles_02
+
+SHA-256
+Catedral.npz   309823fc59a8e00fadeffc7c6ee82dc1336e76039b4d9f55a63888a66c1ed743
+Catedral.png   3ac5eb690a31c8187e168f8f278ebfe9b5632d3ab4be7d4d9342d998e61527da
+
+Cauce7 · Escuelas Mayores y Casa de las Conchas
+Versión del 12 de diciembre de 2026
+
+Los ficheros USAL y Conchas contienen coordenadas de mundo, índices triangulares f int32, posiciones v, normales N y uv float32. Los atlas de 4096 × 4096 tienen origen de textura arriba a la izquierda. Se invierte V al importar en Blender. Conviene desactivar la atenuación por distancia a los bordes UV y orientar las normales hacia cámara cuando se ve un reverso de una moldura. Las nuevas caras requieren volver a generar los mapas de sombras y las partículas que dependen de la superficie.
+
+En la Universidad, el frente principal conserva el relieve procedente de la estimación multivista de Continuo y su recorte según la crestería. Hay retornos hacia el muro posterior, dos accesos hundidos, contrafuertes, ventanas con tracería metálica y arcos, pináculos, cuerpos laterales y cubierta inclinada. La distancia de los retornos de 2,27 m se toma de la documentación de la restauración de la Fundación Santa María la Real, https://santamarialareal.org/el-revivir-de-la-fachada-rica/. La escala general sigue siendo la de escenografía del vuelo.
+
+La portada de la Casa mantiene el relieve de 278 conchas estimadas en las fotografías, con trabajo específico en las jambas, vanos, parteluces, rejería del piso inferior, puerta, zócalo y reflejos. El testero del torreón adapta una fotografía de la esquina y tiene nuevos vanos y relieves de conchas. Se han añadido el volumen de la torre, las alas laterales del edificio, los faldones de teja y el espacio del patio. Se ha completado la sillería mediante muestras de las propias fotografías.
+
+El modelo da prioridad a los frentes y al paso de la cámara por su derecha. Son interpretaciones de escenografía. Los laterales incompletos, las traseras, las cubiertas, los interiores, las partes ocultas por transeúntes y la profundidad de muchas tallas y aberturas se han estimado. El relieve frontal se ha acentuado ligeramente para conservar lectura lateral. Algunos componentes emplean motivos repetidos de fachada. No hay un levantamiento métrico integral ni se han comprobado al centímetro sus medidas o implantación urbana. Evitar atravesar vanos, hacer una órbita por las traseras o acercar la cámara a los extremos y encuentros de las piezas.
+
+Créditos de las fotografías y adaptaciones
+
+Universidad. Josep Maria Viñolas Esteva, Salamanca - Universidad (2), Wikimedia Commons, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Universidad_%282%29.jpg
+Recortes, estimación de profundidad, rectificación y texturas adaptadas. Relación de las demás tomas usadas para estimar la geometría del frente en Continuo/USAL/Fuentes.txt.
+
+Casa de las Conchas. manelzaera, Salamanca, la Casa de las Conchas. Fotografías del frente y adaptaciones de esa textura bajo CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Rectificación, reconstrucción estereoscópica parcial, recortes y adaptación de cromatismo y textura.
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_la_Casa_de_las_Conchas_-_54619071458.jpg
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_la_Casa_de_las_Conchas_-_54617974467.jpg
+Lateral del torreón. Zarateman, Salamanca - Casa de las Conchas 04, Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:Salamanca_-_Casa_de_las_Conchas_04.jpg. Vista rectificada y recortada con ajustes cromáticos y geométricos.
+
+Para regenerar desde Cauce7/Escuelas, ejecutar ../../Taller/venv/bin/python -B model.py USAL y ../../Taller/venv/bin/python -B model.py Conchas. Las vistas u1, u2, c1 y c2 son comprobaciones aisladas con iluminación simple para estudiar la continuidad del volumen.
+
+SALAMANCA • ENTORNO URBANO DE LA REVISIÓN 7
+
+Fondo.npz contiene 221.825 triángulos. Incluye los 56 triángulos del fondo anterior que continúan en la entrada a la Plaza Mayor, con coordenada Y media mayor de 284 m. Se verificó su coincidencia con Brisa6/Geo/Fondo.npz. Los soportales, la portada del Ayuntamiento, el arco de entrada y la Rúa que ya existían en V6 conservan sus propios archivos geométricos fuera de este módulo.
+
+PROCEDENCIA Y ALCANCE
+
+La Rúa reutiliza 22.905 triángulos de Refino/Rua/datos.pkl. Son las partes de cubierta y cerramiento sobre huellas catastrales que quedaban antes de los recortes de cámara de la revisión anterior. Se conserva la transformación a coordenadas de la escena, con traslación de [153,8, 113, −799,4]. La planta de la plaza, la posición de los monumentos y el sentido del vuelo están adaptados al montaje.
+
+El horizonte del casco deriva del mosaico Levantamiento/nube.npy, con 9.882.263 retornos PNOA en su archivo de origen. Se aproximó la altura de los edificios de clase 6 respecto al terreno de clase 2 en una cuadrícula de 1,5 m. Tras filtrar valores aislados, se generaron 123.540 triángulos de cubiertas conectadas y 23.692 de cierres en los bordes. Se limitaron las cotas altas junto a los monumentos para que la silueta de otro edificio del levantamiento no duplique o tape los hitos ya presentes en la escena. El mapa Cotas.jpg es una vista de diagnóstico previa a estos recortes.
+
+El patio de la manzana este, visible en el picado hacia la Rúa, se reconstruye con 11 planos de apoyo y 114 triángulos. Se seleccionaron 6.927 retornos cercanos en altura y se ajustaron planos robustos en las zonas consignadas en patio.csv. La partición en paños se estimó para la toma y las pendientes se limitaron a 0,16. La parte de la cubierta que enlaza con la pieza catastral 5882517TL7358B conserva como referencia la cota de 13,41 m en la escena.
+
+Los 40.718 triángulos de enlaces y 10.800 de remates representan viviendas de fondo, jambas, aleros, balcones, carpinterías, cumbreras, chimeneas y lucernarios. Estos elementos son escenográficos. Su misión es dar continuidad visual a los encuentros entre monumentos y a los tejados vistos en oblicuo. Ni la planta ni el detalle de esos edificios auxiliares están verificados individualmente. No se debe presentar la secuencia como un vuelo topográfico ni como una reconstrucción exacta del casco.
+
+FUENTES
+
+Dirección General del Catastro, servicio INSPIRE de edificios. Los originales y las consultas se conservan en Refino/Rua/Building.gml, BuildingPart.gml, Building.url y BuildingPart.url.
+https://www.catastro.hacienda.gob.es/webinspire/
+https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx
+
+LiDAR PNOA, segunda cobertura, IGN-JCYL-ITACYL 2019. Mosaico de trabajo de Levantamiento/nube.npy y Refino/Rua/full.npy. Se han transformado, recortado y filtrado los datos.
+https://open.scayle.es/es/dataset/lidar-pnoa
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4538-ORT-CLR-RGBI.laz
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4540-ORT-CLR-RGBI.laz
+
+© OpenStreetMap contributors. Se mantiene la orientación de la Rúa del proyecto anterior.
+https://www.openstreetmap.org/copyright
+
+Los materiales reutilizan las muestras de cubierta y fachada de la revisión 6. Se conservan las atribuciones del proyecto para esas texturas.
+
+INTEGRACIÓN Y CONTROL
+
+Las claves v, f, N y uv se cargan en Blender y en city con id 7. El código de materiales está en Entorno.material.fragmento, insertado desde Cauce7/paleta.py. Los materiales 0 y 1 conservan el sombreado anterior. El 2 corresponde a faldones de cubierta, el 3 a cerramientos interiores, el 4 a muros de piedra, el 5 a molduras, el 6 a metal, el 7 a acristalamientos iluminados, el 8 a huecos oscuros, el 9 a terracota y el 10 a lucernarios.
+
+Se comprobó la distancia conservadora a las cajas envolventes de cada triángulo de Fondo.npz en las 4.200 posiciones de cámara de Cauce7/camara.npy. El mínimo fue 5,62 m en el segundo 57,82. La prueba se limita a este fondo. Los controles de color neutro muestran solo entorno, Rúa y siluetas de monumentos, sin suelo, cielo, luces navideñas, público ni composición final. En contacto.log se detallan los segundos, los píxeles de los monumentos, los píxeles cubiertos por el fondo, la proporción respecto a la silueta aún visible y la profundidad mínima de la prueba. En el giro hacia la Clerecía y al dejar su torre fuera de cuadro se producen oclusiones de borde por las cubiertas del primer término.
+
+Para regenerar desde la carpeta principal del proyecto se necesitan el material de levantamiento del proyecto y las dependencias de Taller/venv.
+
+Taller/venv/bin/python -B Cauce7/Entorno/relieve.py
+Taller/venv/bin/python -B Cauce7/Entorno/volumen.py
+Taller/venv/bin/python -B Cauce7/Entorno/distancias.py
+Taller/venv/bin/python -B Cauce7/Entorno/pruebas.py
+
+PASO DEL CORRILLO
+Se trazaron doble arcada, pasos laterales, rejas, balcones y un farol colgante tomando como guía visual la fotografía de Salamanca Film Commission. Geometría realizada para el vuelo con las texturas de piedra de Poly Haven. El trazado y las dimensiones de paso se adaptaron a la cámara. No se usaron píxeles de la fotografía como textura.
+https://salamancafilmcommission.com/local_ver.asp?f=29157&id=1347
+https://salamancafilmcommission.com/FOTO/LOCALIZACION/sfc06138.jpg
+
+PERSONAS ANTE LOS MONUMENTOS
+398 figuras adicionales de la biblioteca de invierno creada en la versión 6. El reparto de los personajes en el eje del vuelo y las posturas son escenográficos.
+
+ARCHIVO DE PROCEDENCIA    /    FUENTES COMPARTIDAS Y COMPARATIVA
+
+PROYECCIONES PRINCIPALES
+Se calibraron y recortaron vistas, se estimó la profundidad y se proyectaron las texturas en mallas. En los materiales finales se aplicaron luz dinámica, color y partículas. El fotograma y las texturas se adaptan desde estas fuentes de Wikimedia Commons.
+
+Catedral Nueva   /   Wolf Gang
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca_noche.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+La Clerecía   /   لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Plaza Mayor   /   MAngeluX from España
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_%2823208468619%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+FACHADA DE ESCUELAS MAYORES  /  UNIVERSIDAD DE SALAMANCA
+
+Se proyectó la fotografía f69 sobre un plano calibrado. El relieve combina medidas fotogramétricas multivista con interpretación de volumen local. Las zonas sin información suficiente se han estimado. Los enlaces y las condiciones de cada archivo se indican a continuación.
+
+f69
+Josep Maria Viñolas Esteva
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Universidad_%282%29.jpg
+https://creativecommons.org/licenses/by/4.0
+
+f124
+Kuock
+https://commons.wikimedia.org/wiki/File:Universidad_de_Salamanca.jpg
+https://creativecommons.org/licenses/by-sa/3.0/es/deed.en
+
+f140
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_03082013_164833_SALAMANCA_0330_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+f10
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Fachada_de_la_Universidad_de_Salamanca_en_octubre_de_2022_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+f150
+MARIA ROSA FERRE ✿ from Vilafranca del penedes, Catalunya
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_Fachada_principal_del_Edificio_hist%C3%B3rico_de_la_Universidad_de_Salamanca%2C_Salamanca_-_MARIA_ROSA_FERRE.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+f122
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Universidad_de_Salamanca_en_octubre_de_2022_09.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+f151
+August Dominus
+https://commons.wikimedia.org/wiki/File:%C5%A0panjolski_studentski_grad_Salamanca_2025.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+f19
+Miguel Hermoso Cuesta
+https://commons.wikimedia.org/wiki/File:Fachada_Escuelas_Mayores_02.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+nacaru
+Nacaru
+https://commons.wikimedia.org/wiki/File:Fachada_escuelas_mayores_Universidad_de_Salamanca.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+f42
+liakada-web
+https://commons.wikimedia.org/wiki/File:Historica_Universidad_de_Salamanca_-_54012103987.jpg
+https://creativecommons.org/licenses/by/2.0
+
+f97
+Cruccone
+https://commons.wikimedia.org/wiki/File:Salamanca_universidad_Patio_de_Escuelas.jpg
+https://creativecommons.org/licenses/by-sa/3.0/es/deed.en
+
+f3
+www.wbayer.com - www.facebook.com/wbayercom
+https://commons.wikimedia.org/wiki/File:2025-Salamanca_-_20.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+f71
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Universidad%2C_Escuelas_Mayores%2C_fachada_01.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+f95
+Cruccone
+https://commons.wikimedia.org/wiki/File:Salamanca_universidad_fachada_01.jpg
+https://creativecommons.org/licenses/by-sa/3.0/es/deed.en
+
+f149
+MARIA ROSA FERRE ✿ from Vilafranca del penedes, Catalunya
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_Fachada_principal_del_Edificio_hist%C3%B3rico_de_la_Universidad_de_Salamanca%2C_Salamanca_-_MARIA_ROSA_FERRE_%281%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Fuentes y crédito
+
+Fotografías de manelzaera, Salamanca, la Casa de las Conchas. Licencia CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Fotografía principal https://commons.wikimedia.org/wiki/File:Salamanca%2C_la_Casa_de_las_Conchas_-_54619071458.jpg
+Segunda vista https://commons.wikimedia.org/wiki/File:Salamanca%2C_la_Casa_de_las_Conchas_-_54617974467.jpg
+Adaptaciones bajo CC BY-SA 4.0. Se realizó rectificación, recorte, enmascarado y estimación de relieve estereoscópico con reconstrucción manual parcial. Los dos originales utilizados son tallas/ori-143.jpg y tallas/ori-142.jpg.
+Referencia auxiliar del Ministerio de Cultura, Biblioteca Pública del Estado en Salamanca, p. 18. El alzado sirve para contrastar la disposición de los elementos, sin incorporar su imagen al relieve.
+https://www.cultura.gob.es/dam/jcr%3A64b92b9e-4269-4ecd-a0d2-8662ac125d77/bpe-salamanca.pdf#page=18
+
+TEXTURAS DE ENTORNO  /  RÚA MAYOR
+
+Derivadas de fotografías de Wikimedia Commons. Se ha rectificado la perspectiva con una homografía por plano y se ha recortado la imagen. Las ortogonales se refieren al plano del muro. Los salientes de balcones conservan parte de su perspectiva original. La escala es visual. No usar estos paños como mediciones ni como inventario de la calle.
+
+A.jpg   1424 × 1536 px   ancho/alto 0.927   Rua016
+Dos pisos de balcones y planta baja con tres arcos. Para segundo plano por la oblicuidad y menor nitidez.
+
+B.jpg   1112 × 1536 px   ancho/alto 0.724   w4_27
+Tres pisos de balcones, una luz exterior y dos escaparates nocturnos.
+
+C.jpg   1507 × 1536 px   ancho/alto 0.981   Rua029
+Dos pisos con mirador de hierro y planta baja de piedra. El tercer eje de huecos repite el segundo y la jamba derecha procede de la misma pared para completar la zona fuera de cuadro.
+
+D.jpg   1392 × 1388 px   ancho/alto 1.003   w4_27
+Cuatro pisos y parte alta de los comercios. La estrella de la foto se ha sustituido con balcones de los pisos superiores para iluminar la calle en 3D.
+
+D_estrella.jpg   1392 × 1388 px   ancho/alto 1.003   w4_27
+La vista previa anterior, conservando el adorno navideño de la fotografía. No prueba cómo es la instalación de la presente temporada.
+
+Rua016
+Raúl Hernández González from Aranda de Duero, Spain
+https://commons.wikimedia.org/wiki/File:La_Rua_y_la_Catedral_%282377876155%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+w4_27
+Nicolas Vigier from Madrid, Spain
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849037574262%29.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Rua029
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520933057%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+
+El movimiento de la cámara pasa cerca de referencias frontales y laterales. El campo de alturas de la Universidad se extendió hasta la rasante y se integraron los paños de ambos lados. En la Casa de las Conchas se colocaron puntos de luz utilizando las posiciones del levantamiento. La Rúa repite y redistribuye los módulos D, B y C sobre las mallas. La calle, el entorno y los segundos planos se han simplificado para el vuelo.
+
+MATERIALES
+Se reutilizaron texturas de Poly Haven para el labrado de los sillares, la cerámica y el pavimento mojado. Se adaptaron la escala, el color y las normales al movimiento de la luz.
+https://polyhaven.com/a/sandstone_blocks_04
+https://polyhaven.com/a/rectangular_paving
+https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/license
+
+DATOS GEOMÉTRICOS Y FUENTES DE APOYO
+Dirección General del Catastro. Geometría de edificios y partes transformada a ejes de la calle para el tramo de la Rúa.
+https://www.catastro.hacienda.gob.es/webinspire/
+IGN, JCYL e ITACYL. PNOA segunda cobertura, 2019. Estimación de cubiertas a partir de datos LiDAR.
+https://open.scayle.es/es/dataset/lidar-pnoa
+En el disco de trabajo, Entrega/Revision2/Controles conserva los métodos para el puente, la Rúa, la Clerecía y el Ayuntamiento y un inventario ampliado de las series de fotogrametría de apoyo. La geometría del arco procede del modelo del puente de esa revisión.
+
+Grabaciones ambientales • fragmentos editados, filtrados y mezclados con efectos y música.
+Water on Rocks — Dsw4
+https://commons.wikimedia.org/wiki/File:Water_on_Rocks.ogg
+https://creativecommons.org/licenses/by/3.0/
+
+Circulation carrefour — Luk
+https://commons.wikimedia.org/wiki/File:Circulation_carrefour.ogg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Brokindsleden - The sounds of traffic — Sounds of Changes, grabación de Fredrik Johansson
+https://commons.wikimedia.org/wiki/File:Brokindsleden_-_The_sounds_of_traffic.webm
+https://creativecommons.org/licenses/by/3.0/
+
+Hofer Weihnachtsmarkt am Abend 20251219 C1694 — PantheraLeo1359531
+https://commons.wikimedia.org/wiki/File:Hofer_Weihnachtsmarkt_am_Abend_20251219_C1694.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+
+DISEÑO SONORO
+Se añadieron ráfagas de aire y reverberación en los pasos bajo los arcos, destellos afinados e impactos de graves. El murmullo de fondo procede de otro mercado navideño. El agua, el tráfico y las voces son recreaciones ambientales con grabaciones de archivo.
+
+MÚSICA    /    CLEJAN
+Lutier’s Carol (Instrumental) · Clejan
+https://audiio.com/clejan/lutiers-carol/lutiers-carol-instrumental
+https://audiio.com/terms
+
+
+
+
+OVACIÓN Y EFECTOS DE LA REVISIÓN 5
+
+«concert crowd cheering» de fxcv, Freesound 645337. Público al terminar un concierto en Düsseldorf el 17 de julio de 2022. Grabación de archivo publicada el 1 de agosto de 2022 con licencia CC0 1.0.
+https://freesound.org/people/fxcv/sounds/645337/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+La primera ovación responde a la estrella en el segundo 69,12. La segunda crece desde el 71,40 al encenderse la plaza. Se seleccionaron gritos de alegría y aplausos de la toma original, se distribuyeron en estéreo y se añadieron reflexiones de los soportales. El ambiente de la plaza es una recreación sonora.
+
+Versilian Community Sample Library, Versilian Studios, CC0 1.0. Se combinaron golpes aislados de bombo, toms y platos, crescendos y cortinas de campanillas con ráfagas de aire, destellos y resonancias graves generadas para los cambios de luz y de dirección de vuelo.
+https://github.com/sgossner/VCSL
+https://creativecommons.org/publicdomain/zero/1.0/
+
+
+LA CLERECÍA    /    BRISA 6
+12 de diciembre de 2026
+
+Conjunto.npz y Conjunto.png forman una pareja. Atlas RGBA de 5.136 por 2.048. Las coordenadas de la calle se mantienen. El centro del frente queda en (126, 172, 0) y la punta superior llega a 46,65 unidades de escena. Se incluyen 775.702 vértices y 1.481.130 triángulos. Se conservaron las UV del objeto 3 en Brisa6 y se regeneraron las partículas sobre la malla actual.
+
+Se rectificaron por separado los campanarios de la fotografía de Hugh Llewelyn. La toma de Richard Mortel aporta esculturas que en la otra toma tapa un ave, el bronce y la disposición de las aberturas. En el vano frontal izquierdo no se aprecia la campana que sí hay en el derecho. El remate derecho tiene además una veleta bajo el aro de la cruz.
+
+Cada cuerpo incorpora las aberturas de arco con intradós modelado, jambas, umbrales y cámara en penumbra, chaflanes laterales y pedestales con esculturas y obeliscos. Se ha modelado la campana derecha con su yugo, eje y badajo. Las cúpulas siguen un perfil continuo con nervios. Las hiladas horizontales que se aprecian en las fotos se conservan con menor relieve. El coronamiento incluye balaustres independientes, arcos y columnillas en el templete, florones, cruces radiadas y veleta. El grano de arenisca y las manchas de humedad en las juntas son interpretaciones de acabado.
+
+Las torres comparten un sistema de proporciones estimado. Los flancos, el interior oscuro, las caras traseras, el acabado de los perfiles y las esculturas no tienen mediciones individuales. Las dos plantas inferiores conservan la rectificación de Tor050, completando el lateral derecho por correspondencia con el izquierdo. La geometría está preparada para el vuelo de cámara y no para un levantamiento métrico o una reproducción de conservación.
+
+Vista frontal en frontal.jpg, comprobaciones a la altura de los campanarios en primer.jpg y segunda.jpg, pruebas de ruta en vuelo.jpg. El control de la malla se hizo antes de la iluminación final de la película.
+
+Procedencia de las fotografías de textura y detalle
+
+Tor050
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Coe061
+Hugh Llewelyn from Keynsham, UK
+https://commons.wikimedia.org/wiki/File:Salamanca_University%2C_Salamanca_%2850382731747%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Coe026
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:La_Clerecia%2C_17th_century_BAroque_church%2C_Salamanca_%284%29_%2829413435145%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Las fotos se recortaron, rectificaron, ajustaron de color y se reasignaron mediante UV sobre la nueva geometría. Se combinaron regiones de varios originales y algunas zonas se completaron por simetría. Se indican las licencias por imagen. Conservar los créditos y las condiciones de la adaptación.
+
+Grano de arenisca
+Sandstone Blocks 04, Poly Haven, CC0
+https://polyhaven.com/a/sandstone_blocks_04
+
+Casa Consistorial y alas inmediatas · V6
+
+Sustituir a la vez Ayuntamiento.npz y Ayuntamiento.png y regenerar sombras y polvo. El sistema de coordenadas no cambia. UV normalizadas desde la esquina superior izquierda. Atlas RGBA de 6144 × 2304 píxeles. La geometría recorta los huecos sin necesidad de transparencia en la textura. El cuerpo central y su reloj se sitúan en x = 155 m. El alzado de las alas se mantiene junto a y = 386 m.
+
+Se ha trasladado una fotografía de luz difusa al sistema de la cámara nocturna con la calibración extrínseca e intrínseca de Registro/Fusion. La referencia de superficie son los 1.527.429 puntos de Refino/Ayto/Consenso.npz. Los detalles de dos vistas adicionales se incorporan a las tallas y al campanario. Se han evitado duplicaciones en los parteluces y se ha reducido la luz nocturna ya impresa en las alas. Los valores RGB medianos del centro son 173, 145 y 117. El percentil 98 de esa zona es 206, 174 y 145. Conviene iluminar a partir de esta base y regenerar el mapa de sombras.
+
+Las cornisas recorren perfiles continuos en profundidad. Se han añadido carpinterías, lamas, vidrios independientes, cuerpos de campana con aros y labios de bronce, mampostería en las jambas y dovelas en el intradós. Las figuras de los pretiles tienen ahora contornos extraídos de la toma diurna y dorso redondeado. Las estimaciones de sus espaldas y rostros se destinan al plano de vuelo, sin precisión topográfica. Persisten limitaciones de las fuentes en las alas, caras ocultas y fondos de soportales. Los reflejos del vidrio, el acabado del bronce y la esfera romana del reloj son recreaciones. La hora se conserva en torno a la una y treinta y cinco.
+
+Fuentes de la textura
+Bernardo Baggio, Portugal e Espanha DSC04633, CC BY 2.0. Fotografía base del cuerpo central, reproyectada, corregida y con adaptación tonal.
+https://commons.wikimedia.org/wiki/File:Portugal_e_Espanha_DSC04633_%2826010044636%29.jpg
+Richard Mortel, Plaza Mayor, Salamanca, 1729-55 (14), CC BY 2.0. Detalle de los elementos decorativos.
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%2814%29_%2829132562310%29.jpg
+Turol Jones, WLM14ES 02082013 194151 SALAMANCA 0209, CC BY 2.0. Detalle de la corona y el campanario.
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194151_SALAMANCA_0209_-_.jpg
+MAngeluX from España, Plaza Mayor, CC BY 2.0. Referencia nocturna principal de proporciones y alas, con corrección de contraste y color.
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_%2823208468619%29.jpg
+Licencia común https://creativecommons.org/licenses/by/2.0/
+
+Otras fotografías de consulta visual sin incorporación directa al atlas
+PMRMaeyaert https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor-PM_16898.jpg
+Keta https://commons.wikimedia.org/wiki/File:Plaza_Mayor_Salamanca.jpg
+Los demás créditos y licencias del registro geométrico se conservan en Entrega/Geometria/Fuentes.txt.
+
+Desde esta carpeta, ejecutar por orden con ../../Taller/venv/bin/python -B los ficheros datos.py, luzdifusa.py, modelo.py y verificar.py. Los controles sin las luces ni la atmósfera del vuelo son frente.jpg, diagonal.jpg, reverso.jpg, relieve.jpg, reloj_control.jpg, arcos.jpg y pretil.jpg.
+
+GALERÍAS, ILUMINACIÓN Y MOVIMIENTO DE LA PLAZA
+Se adaptó la geometría y la textura de las alas de la fachada norte para prolongar en ángulo las dos galerías laterales. El ritmo de los vanos y la longitud de los laterales son aproximaciones escénicas. Se modelaron cinco mástiles y paños con la disposición de Cas038, Cas041, Cas049, Cas062 y Cas094. Los colores y pliegues reproducen sus rasgos más visibles. La heráldica fina se ha simplificado. El vuelo incluye 105 puntos de iluminación en las zonas de portales, faroles y arranques de columnas. Para la reconstrucción de la esfera se usaron las referencias de la revisión 5.
+
+PÚBLICO DE INVIERNO · REVISIÓN 6
+
+Las 4.764 figuras conservan los centros, alturas nominales, orientaciones de partida y semillas de Continuo/Gente/reparto.csv, copiado sin cambios. Hay 264 personas en la Rúa Mayor y 4.500 en la Plaza Mayor. Se mantienen los 321 teléfonos y las 507 personas de menor estatura. La población es ficticia. Las voces y los aplausos del montaje proceden de grabaciones de archivo.
+
+La malla de reposo contiene 1.555.726 vértices y 2.798.248 triángulos. El detalle se decide por la altura proyectada de cada figura en la trayectoria de cámara de la revisión 6. Hay cuatro niveles. La geometría cercana incluye capas de ropa, bufandas, gorros, peinados, mochilas, puños, guantes, calzado y rasgos faciales. Los ojos, párpados, gafas, labios y tejidos se resuelven con coordenadas locales en el pase de imagen.
+
+PERSONAS Y MOVIMIENTO
+
+El pase externo emplea el tiempo real de la canción. Hay cambios suaves de apoyo, miradas, codos y brazos articulados, bocas en movimiento y teléfonos que se levantan. Las respuestas a la estrella y la iluminación se escalonan en el tiempo. Los pies y las suelas conservan sus posiciones. No hay desplazamiento vertical de la figura completa.
+
+El archivo gestos.csv recoge por persona el identificador de pose, el nivel de detalle y la altura máxima estimada en píxeles para 1.920 px verticales.
+0   470 inmóviles
+1   731 observan
+2   1.032 conversan con otras personas próximas
+3   597 aplauden
+4   321 saludan y alzan un brazo
+5   321 sujetan móviles
+6   339 tienen las manos en los bolsillos
+7   320 tienen los brazos cruzados
+8   633 conservan una postura de paso con los pies fijos
+
+
+REGISTRO DE GEOMETRÍA
+
+SALAMANCA    /    La primera estrella
+12 de diciembre de 2026    /    Estudio interno. Fotogrametría, control geométrico y prueba de luz.
+
+Se han redimensionado fotografías, calculado cámaras, correspondencias y profundidad, generado mallas y superpuesto marcas de comprobación. En el vídeo, los puntos se iluminan en función de su posición, la intensidad muestreada y el apoyo multivista. El arco es un trazo escénico inspirado en la fotografía w9_135. Los derechos de cada fuente corresponden a sus autores. Antes de publicar hay que revisar las condiciones aplicables a las adaptaciones y a la mezcla sonora, y conservar las atribuciones pertinentes. Este inventario recoge metadatos de las fichas y no sustituye la licencia de origen.
+
+REFERENCIAS DE LAS LÁMINAS    /    Wikimedia Commons
+
+w2_121    Salamanca Ayuntamiento por la tarde.JPG
+Jentges Foto hecho por Aly Jentges de Luxemburgo
+https://commons.wikimedia.org/wiki/File:Salamanca_Ayuntamiento_por_la_tarde.JPG
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+Coe061    Salamanca University, Salamanca (50382731747).jpg
+Hugh Llewelyn from Keynsham, UK
+https://commons.wikimedia.org/wiki/File:Salamanca_University%2C_Salamanca_%2850382731747%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur027    Salamanca - Catedral Nueva, exterior 17.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_exterior_17.jpg
+https://creativecommons.org/licenses/by/3.0
+
+Cat035    Catedral Nueva de Salamanca18.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca18.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor050    Pontifical University of Salamanca 11.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas096    WLM14ES - 02082013 194345 SALAMANCA 0217 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194345_SALAMANCA_0217_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+w9_135    Salamanca (49555597346).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849555597346%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+Cam091    Salamanca (49520190118).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520190118%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Datos altimétricos derivados de LiDAR PNOA2 • IGN-JCYL-ITACYL • 2019 • bloques 274-4538 y 274-4540.
+https://open.scayle.es/es/dataset/lidar-pnoa
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4538-ORT-CLR-RGBI.laz
+https://ss3.scayle.es/lidarcyl/pnoa2/lazfiles/sw/PNOA-2019-CYL-SW-274-4540-ORT-CLR-RGBI.laz
+Grabaciones ambientales • fragmentos editados, filtrados y mezclados con efectos y música.
+Water on Rocks — Dsw4
+https://commons.wikimedia.org/wiki/File:Water_on_Rocks.ogg
+https://creativecommons.org/licenses/by/3.0/
+
+Circulation carrefour — Luk
+https://commons.wikimedia.org/wiki/File:Circulation_carrefour.ogg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Brokindsleden - The sounds of traffic — Sounds of Changes, grabación de Fredrik Johansson
+https://commons.wikimedia.org/wiki/File:Brokindsleden_-_The_sounds_of_traffic.webm
+https://creativecommons.org/licenses/by/3.0/
+
+Hofer Weihnachtsmarkt am Abend 20251219 C1694 — PantheraLeo1359531
+https://commons.wikimedia.org/wiki/File:Hofer_Weihnachtsmarkt_am_Abend_20251219_C1694.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+FOTOGRAFÍAS CALIBRADAS    /    Índice completo de 149 entradas en ocho bloques
+La selección de mapas indica las fotos que encabezan cada estimación densa. Las demás intervienen en el ajuste de las cámaras o como vistas auxiliares.
+
+AYUNTAMIENTO    /    15 cámaras
+Mapas de profundidad    w2_126, w2_121, w2_78, w2_41, w2_40, w2_43, w2_1, w2_176
+
+w2_1    -Salamanca, Spain (15984579741).jpg
+Brianna Laugher from Melbourne, Australia
+https://commons.wikimedia.org/wiki/File:-Salamanca%2C_Spain_%2815984579741%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/deed.en
+
+w2_113    Salamanca - Plaza Mayor at night.jpg
+Benjamin Smith
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Plaza_Mayor_at_night.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_116    Salamanca 123.jpg
+FrDr
+https://commons.wikimedia.org/wiki/File:Salamanca_123.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_121    Salamanca Ayuntamiento por la tarde.JPG
+Jentges Foto hecho por Aly Jentges de Luxemburgo
+https://commons.wikimedia.org/wiki/File:Salamanca_Ayuntamiento_por_la_tarde.JPG
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_126    Salamanca, Plaza Mayor (8194895646).jpg
+manuel m. v. from Valdemoro, Spain
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor_%288194895646%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+w2_128    Salamanca, Plaza Mayor - 54617960382 13.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor_-_54617960382_13.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_129    Salamanca, Plaza Mayor - 54617960382 14.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor_-_54617960382_14.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_149    Salamanca, Plaza Mayor-PM 16898.jpg
+PMRMaeyaert
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor-PM_16898.jpg
+https://creativecommons.org/licenses/by-sa/3.0/deed.en
+
+w2_176    WLM14ES - 03082013 234212 SALAMANCA 0601 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_03082013_234212_SALAMANCA_0601_-_.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+w2_40    Plaza Mayor (23208468619).jpg
+MAngeluX from España
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_%2823208468619%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+w2_41    Plaza Mayor - Casa Consistorial (Salamanca).jpg
+JnCrlsMG
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_-_Casa_Consistorial_%28Salamanca%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w2_43    Plaza Mayor - Salamanca (47009935784).jpg
+Esther Westerveld from Nieuwkoop, Nederland
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_-_Salamanca_%2847009935784%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+w2_78    Plaza Mayor Salamanca.jpg
+Keta
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_Salamanca.jpg
+https://creativecommons.org/licenses/by/2.5/deed.en
+
+w2_80    Plaza Mayor. Salamanca (130234010).jpg
+Laureà from Igualada, Valls i Barcelona (CAT)
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor._Salamanca_%28130234010%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+w2_9    ES Salamanca 0111 009 (17245216282).jpg
+Diego Tirira from Quito, Ecuador
+https://commons.wikimedia.org/wiki/File:ES_Salamanca_0111_009_%2817245216282%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/deed.en
+
+DIA    /    29 cámaras
+Mapas de profundidad    Cas096, Cas057, Cas056, Cas048, Cas058, Cas094, Cas097, Cas041
+
+Cas004    AYUNTAMIENTO DE SALAMANCA.jpg
+ROCIOP-M
+https://commons.wikimedia.org/wiki/File:AYUNTAMIENTO_DE_SALAMANCA.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas005    Ayuntamiento Salamanca (49093011113).jpg
+xiquinhosilva from Cacau
+https://commons.wikimedia.org/wiki/File:Ayuntamiento_Salamanca_%2849093011113%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas027    Plaza Mayor (51467366657).jpg
+Marmontel
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_%2851467366657%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas030    Plaza Mayor - panoramio - carlos corzo.jpg
+carlos corzo
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_-_panoramio_-_carlos_corzo.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cas037    Plaza Mayor de Salamanca Ayuntamiento Café Novelty.JPG
+Pravdaverita
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Salamanca_Ayuntamiento_Caf%C3%A9_Novelty.JPG
+https://creativecommons.org/licenses/by/3.0
+
+Cas038    Plaza Mayor de Salamanca en octubre de 2022 78.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Salamanca_en_octubre_de_2022_78.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas039    Plaza Mayor de Salamanca en octubre de 2022 80.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Salamanca_en_octubre_de_2022_80.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas040    Plaza Mayor de Salamanca en octubre de 2022 81.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Salamanca_en_octubre_de_2022_81.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas041    Plaza Mayor de Salamanca en octubre de 2022 84.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Salamanca_en_octubre_de_2022_84.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas042    Plaza Mayor in -Salamanca, Spain (15821325269).jpg
+Brianna Laugher from Melbourne, Australia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor_in_-Salamanca%2C_Spain_%2815821325269%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Cas047    Plaza Mayor, Salamanca During Day in 2019.jpg
+Envision Studio
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca_During_Day_in_2019.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Cas048    Plaza Mayor, Salamanca, 1729-55 (13) (29312270112).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%2813%29_%2829312270112%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas049    Plaza Mayor, Salamanca, 1729-55 (14) (29132562310).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%2814%29_%2829132562310%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas050    Plaza Mayor, Salamanca, 1729-55 (16) (29386013426).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%2816%29_%2829386013426%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas051    Plaza Mayor, Salamanca, 1729-55 (2) (29312689112).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%282%29_%2829312689112%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas052    Plaza Mayor, Salamanca, 1729-55 (3) (29341157561).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca%2C_1729-55_%283%29_%2829341157561%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas055    Plaza Mayor, Salamanca.JPG
+Stef Mec
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca.JPG
+http://www.gnu.org/copyleft/fdl.html
+
+Cas056    Plaza Mayor, Salamanca00.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca00.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas057    Plaza Mayor, Salamanca01.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas058    Plaza Mayor, Salamanca02.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca02.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas059    Plaza Mayor, Salamanca03.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Salamanca03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cas062    Portugal e Espanha DSC04633 (26010044636).jpg
+Bernardo Baggio
+https://commons.wikimedia.org/wiki/File:Portugal_e_Espanha_DSC04633_%2826010044636%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas077    Salamanca Capital - 128 (30600073443).jpg
+Luis Rogelio HM
+https://commons.wikimedia.org/wiki/File:Salamanca_Capital_-_128_%2830600073443%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Cas089    Salamanca-3 (36640040035).jpg
+Jen Hunter from Los Gatos, CA, United States
+https://commons.wikimedia.org/wiki/File:Salamanca-3_%2836640040035%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas091    Salamanca-Espana0001.JPG
+Diego Delso (1974–) Alternative names Poco a poco Description Spanish free-license photographer and Wikimedian Date of birth 19 May 1974 Location of birth Alicante Authority file : Q28147777 VIAF : 3616170939435815660001 creator QS:P170,Q28147777
+https://commons.wikimedia.org/wiki/File:Salamanca-Espana0001.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cas093    WLM14ES - 02082013 194130 SALAMANCA 0207 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194130_SALAMANCA_0207_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas094    WLM14ES - 02082013 194151 SALAMANCA 0209 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194151_SALAMANCA_0209_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas096    WLM14ES - 02082013 194345 SALAMANCA 0217 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194345_SALAMANCA_0217_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cas097    WLM14ES - 02082013 194422 SALAMANCA 0218 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_194422_SALAMANCA_0218_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+CATEDRAL    /    36 cámaras
+Mapas de profundidad    Cat036, Cat024, Cat031, Cat030, Cat040, Cat080, Cat078, Cat079, Cat083, w0_84
+
+Cat004    68374-Salamanca (49093520276).jpg
+xiquinhosilva from Cacau
+https://commons.wikimedia.org/wiki/File:68374-Salamanca_%2849093520276%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cat012    Catedral de Salamanca a1.jpg
+Coralma*
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_a1.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat016    Catedral Nueva (Salamanca) 3.jpg
+Raystorm
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_%28Salamanca%29_3.jpg
+https://creativecommons.org/licenses/by-sa/3.0/es/deed.en
+
+Cat023    Catedral Nueva de Salamanca.jpg
+Gvazquez
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca.jpg
+https://creativecommons.org/licenses/by-sa/3.0/es/deed.en
+
+Cat024    Catedral Nueva de Salamanca02.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca02.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat025    Catedral Nueva de Salamanca03.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat026    Catedral Nueva de Salamanca04.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca04.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat027    Catedral Nueva de Salamanca05.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca05.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat028    Catedral Nueva de Salamanca07.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca07.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat029    Catedral Nueva de Salamanca08.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca08.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat030    Catedral Nueva de Salamanca09.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca09.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat031    Catedral Nueva de Salamanca10.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca10.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat032    Catedral Nueva de Salamanca11.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca11.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat033    Catedral Nueva de Salamanca12.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca12.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat034    Catedral Nueva de Salamanca17.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca17.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat035    Catedral Nueva de Salamanca18.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca18.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat036    Catedral Nueva de Salamanca19.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca19.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat037    Catedral Nueva de Salamanca20.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca20.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat038    Catedral Nueva de Salamanca22.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca22.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat039    Catedral Nueva de Salamanca23.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca23.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat040    Catedral Nueva de Salamanca24.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca24.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat041    Catedral Nueva de Santa María del Asedio - panoramio (15).jpg
+Björn S.
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Santa_Mar%C3%ADa_del_Asedio_-_panoramio_%2815%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cat042    Catedral Nueva, Salamanca - 55503515847.jpg
+Wolf Gang
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva%2C_Salamanca_-_55503515847.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat043    Catedral Nueva, Salamanca - panoramio.jpg
+Eduardo Manchon
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva%2C_Salamanca_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cat072    Salamanca (49520262883).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520262883%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cat078    Salamanca - Catedral Nueva - 01.jpg
+Xosema
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva_-_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat079    Salamanca - Catedral Nueva - 03.jpg
+Xosema
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva_-_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Cat080    Salamanca - Catedral Nueva, exterior 01.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_exterior_01.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Cat081    Salamanca - Catedral Nueva, nocturno 05.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_nocturno_05.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Cat082    Salamanca 062.jpg
+JoJan
+https://commons.wikimedia.org/wiki/File:Salamanca_062.jpg
+https://creativecommons.org/licenses/by/4.0
+
+Cat083    Salamanca 2008 - panoramio.jpg
+Augustin Liviu
+https://commons.wikimedia.org/wiki/File:Salamanca_2008_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Cat084    Salamanca Capital - 056 (31407528715).jpg
+Luis Rogelio HM
+https://commons.wikimedia.org/wiki/File:Salamanca_Capital_-_056_%2831407528715%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+w0_60    Salamanca - Catedral Nueva, nocturno 05.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_nocturno_05.jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+w0_62    Salamanca - Catedral Nueva, nocturno 07.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_nocturno_07.jpg
+https://creativecommons.org/licenses/by/3.0/deed.en
+
+w0_84    Salamanca, Plaza Mayor - 54617960382 17.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Plaza_Mayor_-_54617960382_17.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+w0_9    Catedral Nueva de Salamanca noche.jpg
+Wolf Gang
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca_noche.jpg
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+SUR    /    40 cámaras
+Mapas de profundidad    Sur027, Sur046, Sur016, Sur013, Sur014, Sur028, Sur033, Sur035, Sur029, Sur041
+
+Sur000    23 Catedral Nueva, Salamanca.jpg
+Jesusccastillo
+https://commons.wikimedia.org/wiki/File:23_Catedral_Nueva%2C_Salamanca.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur001    Approaching the cathedral via patio chico.jpg
+Steve Slater
+https://commons.wikimedia.org/wiki/File:Approaching_the_cathedral_via_patio_chico.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur002    Catedral de Salamanca (31746329672).jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_%2831746329672%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur003    Catedral de Salamanca (31856664016).jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_%2831856664016%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur004    Catedral de Salamanca - 54010334177.jpg
+liakada-web
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_-_54010334177.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur006    Catedral de Salamanca - 54011233171.jpg
+liakada-web
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_-_54011233171.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur009    Catedral de Salamanca - 54011561504.jpg
+liakada-web
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca_-_54011561504.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur012    Catedral de Salamanca. Patio chico.jpg
+Fernando Prada Sanroman
+https://commons.wikimedia.org/wiki/File:Catedral_de_Salamanca._Patio_chico.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+Sur013    Catedral Nueva de Santa María del Asedio - panoramio (3).jpg
+Björn S.
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Santa_Mar%C3%ADa_del_Asedio_-_panoramio_%283%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Sur014    Catedral Vieja de Salamanca (facade).jpg
+https://www.flickr.com/photos/dustpuppy/
+https://commons.wikimedia.org/wiki/File:Catedral_Vieja_de_Salamanca_%28facade%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur015    Catedral vieja de santa maria salamanca camino albergue.jpg
+Manuel Reichetseder
+https://commons.wikimedia.org/wiki/File:Catedral_vieja_de_santa_maria_salamanca_camino_albergue.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur016    Church in Salamanca (2) (48503756572).jpg
+Verity Cridland
+https://commons.wikimedia.org/wiki/File:Church_in_Salamanca_%282%29_%2848503756572%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur017    Church in Salamanca (48503779542).jpg
+Verity Cridland
+https://commons.wikimedia.org/wiki/File:Church_in_Salamanca_%2848503779542%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur018    Fachada sur de la Catedral Nueva de Salamanca.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Fachada_sur_de_la_Catedral_Nueva_de_Salamanca.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur020    Niebla monumental DSCN4968 (34175552684).jpg
+Dario Alvarez from Orense, España
+https://commons.wikimedia.org/wiki/File:Niebla_monumental_DSCN4968_%2834175552684%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur021    Nouvelle cathédrale de Salamanque (51467399882).jpg
+Marmontel
+https://commons.wikimedia.org/wiki/File:Nouvelle_cath%C3%A9drale_de_Salamanque_%2851467399882%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur022    Old Cathedral in Salamanca, Spain (36318995656).jpg
+Tim Adams from San Francisco
+https://commons.wikimedia.org/wiki/File:Old_Cathedral_in_Salamanca%2C_Spain_%2836318995656%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur025    Portal i exterior de la catedral nova de Salamanca.jpg
+Joaquim Morelló (1858–1926) Alternative names Joaquim Morelló i Nart Description Spanish Date of birth/death 26 September 1858 15 April 1926 Location of birth/death Esterri d'Àneu Barcelona Authority file : Q20003601 creator QS:P170,Q20003601
+https://commons.wikimedia.org/wiki/File:Portal_i_exterior_de_la_catedral_nova_de_Salamanca.jpg
+https://creativecommons.org/publicdomain/mark/1.0/deed.en
+
+Sur026    Salamanca - Catedral 0217 (34422047870).jpg
+Pedro from Maia (Porto), Portugal
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_0217_%2834422047870%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Sur027    Salamanca - Catedral Nueva, exterior 17.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_exterior_17.jpg
+https://creativecommons.org/licenses/by/3.0
+
+Sur028    Salamanca - Catedral Nueva, exterior 18.jpg
+Zarateman
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Catedral_Nueva%2C_exterior_18.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Sur029    Salamanca Capital - 043 (31371449686).jpg
+Luis Rogelio HM
+https://commons.wikimedia.org/wiki/File:Salamanca_Capital_-_043_%2831371449686%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur030    Salamanca Capital - 044 (31292790471).jpg
+Luis Rogelio HM
+https://commons.wikimedia.org/wiki/File:Salamanca_Capital_-_044_%2831292790471%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur031    Salamanca Capital - 045 (31263264842).jpg
+Luis Rogelio HM
+https://commons.wikimedia.org/wiki/File:Salamanca_Capital_-_045_%2831263264842%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur033    Salamanca Catedral Nueva 508.jpg
+GFreihalter
+https://commons.wikimedia.org/wiki/File:Salamanca_Catedral_Nueva_508.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Sur034    Salamanca Cathedral (new) 2023 - South façade.jpg
+Fernando
+https://commons.wikimedia.org/wiki/File:Salamanca_Cathedral_%28new%29_2023_-_South_fa%C3%A7ade.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur035    Salamanca en octubre de 2022 69.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Salamanca_en_octubre_de_2022_69.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur036    Salamanca en octubre de 2022 70.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Salamanca_en_octubre_de_2022_70.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur037    Salamanca en octubre de 2022 71.jpg
+Emilio J. Rodríguez Posada (1986–) Alternative names Emijrp Description Spanish Wikipedian Date of birth 1986 Location of birth Spain Authority file : Q30564104 creator QS:P170,Q30564104
+https://commons.wikimedia.org/wiki/File:Salamanca_en_octubre_de_2022_71.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur038    Salamanca, catedral - 54618561283.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_catedral_-_54618561283.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur039    Salamanca, catedral - 54618651270.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_catedral_-_54618651270.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur040    Salamanca, catedral - 54618651485.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_catedral_-_54618651485.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur041    Salamanca, catedral 01.jpg
+LBM1948
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_catedral_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur042    Salamanca, catedral 02.jpg
+LBM1948
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_catedral_02.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Sur043    Salamanca, Kastilja zimi.jpg
+August Dominus
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Kastilja_zimi.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Sur044    Salamanca, Kastilja, Španjolska u siječnju.jpg
+August Dominus
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Kastilja%2C_%C5%A0panjolska_u_sije%C4%8Dnju.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Sur045    Salamanca, Kastilja, Španjolska zimi.jpg
+August Dominus
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Kastilja%2C_%C5%A0panjolska_zimi.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Sur046    Salamanca, Spain - panoramio (38).jpg
+Ben Bender
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_Spain_-_panoramio_%2838%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+Sur047    Spain-91 (2218869896).jpg
+Dennis G. Jarvis Alternative names pseudonym : archer10; Archer10 Description photographer Authority file : Q122977591 creator QS:P170,Q122977591 Please see the license conditions. Also, if used outside WMF projects, the photographer would appreciate if you'd let them know
+https://commons.wikimedia.org/wiki/File:Spain-91_%282218869896%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Sur048    Spain-92 (2218870044).jpg
+Dennis G. Jarvis Alternative names pseudonym : archer10; Archer10 Description photographer Authority file : Q122977591 creator QS:P170,Q122977591 Please see the license conditions. Also, if used outside WMF projects, the photographer would appreciate if you'd let them know
+https://commons.wikimedia.org/wiki/File:Spain-92_%282218870044%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+CLERECIA    /    10 cámaras
+Mapas de profundidad    Tor050, Tor048, Tor053, Tor055, Tor068, Tor046
+
+Tor044    Pontifical University of Salamanca 03.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor045    Pontifical University of Salamanca 04.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_04.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor046    Pontifical University of Salamanca 05.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_05.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor048    Pontifical University of Salamanca 09.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_09.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor050    Pontifical University of Salamanca 11.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor053    Pontifical University of Salamanca 14.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_14.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor055    Pontifical University of Salamanca 20.jpg
+لا روسا
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_20.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tor068    Salamanca - Fachada de la Universidad Pontifícia. La clerecía.jpg
+Hector Blanco de Frutos
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Fachada_de_la_Universidad_Pontif%C3%ADcia._La_clerec%C3%ADa.jpg
+https://creativecommons.org/licenses/by/2.5
+
+Tor089    Salamanca, la Clerecía - 54621342781.jpg
+manelzaera
+https://commons.wikimedia.org/wiki/File:Salamanca%2C_la_Clerec%C3%ADa_-_54621342781.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+w1_33    WLM14ES - 02082013 221355 SALAMANCA 0234 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_02082013_221355_SALAMANCA_0234_-_.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
+
+TORRES    /    10 cámaras
+Mapas de profundidad    Coe061, Coe062, Coe014, Coe026, Coe078, Coe024, Coe079, Coe081
+
+Coe014    Clerecia wts.jpg
+Dario
+https://commons.wikimedia.org/wiki/File:Clerecia_wts.jpg
+https://creativecommons.org/licenses/by-sa/1.0
+
+Coe024    La Clerecia, 17th century BAroque church, Salamanca (2) (29378950456).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:La_Clerecia%2C_17th_century_BAroque_church%2C_Salamanca_%282%29_%2829378950456%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe026    La Clerecia, 17th century BAroque church, Salamanca (4) (29413435145).jpg
+Richard Mortel from Riyadh, Saudi Arabia
+https://commons.wikimedia.org/wiki/File:La_Clerecia%2C_17th_century_BAroque_church%2C_Salamanca_%284%29_%2829413435145%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe038    Salamanca (49520249588).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520249588%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe043    Salamanca (49520771626).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520771626%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe061    Salamanca University, Salamanca (50382731747).jpg
+Hugh Llewelyn from Keynsham, UK
+https://commons.wikimedia.org/wiki/File:Salamanca_University%2C_Salamanca_%2850382731747%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Coe062    Salamanca University, Salamanca (50382731942).jpg
+Hugh Llewelyn from Keynsham, UK
+https://commons.wikimedia.org/wiki/File:Salamanca_University%2C_Salamanca_%2850382731942%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+Coe078    WLM14ES - 04082013 104051 SALAMANCA 0662 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_04082013_104051_SALAMANCA_0662_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe079    WLM14ES - 04082013 104230 SALAMANCA 0667 - .jpg
+Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_04082013_104230_SALAMANCA_0667_-_.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Coe081    WLM14ES - Casa de las Conchas, Salamanca - MARIA ROSA FERRE.jpg
+MARIA ROSA FERRE ✿ from Vilafranca del penedes, Catalunya
+https://commons.wikimedia.org/wiki/File:WLM14ES_-_Casa_de_las_Conchas%2C_Salamanca_-_MARIA_ROSA_FERRE.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+CAMPANARIO    /    5 cámaras
+Mapas de profundidad    Cam091, Cam100, Cam095, Cam094, Cam040
+
+Cam040    Catedral Nueva de Salamanca Fachada Exterior 44.jpg
+Tamorlan
+https://commons.wikimedia.org/wiki/File:Catedral_Nueva_de_Salamanca_Fachada_Exterior_44.jpg
+https://creativecommons.org/licenses/by/3.0
+
+Cam091    Salamanca (49520190118).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520190118%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam094    Salamanca (49520711556).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520711556%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam095    Salamanca (49520711561).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520711561%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Cam100    Salamanca (49520927212).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520927212%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+PUENTE    /    4 cámaras
+Mapas de profundidad    w9_135, Rom125, Rom134, Rom126
+
+Rom125    Salamanca (49520940727).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520940727%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Rom126    Salamanca (49520940762).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849520940762%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+Rom134    Salamanca (49555597316).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849555597316%29.jpg
+https://creativecommons.org/licenses/by/2.0
+
+w9_135    Salamanca (49555597346).jpg
+Sergei Gussev
+https://commons.wikimedia.org/wiki/File:Salamanca_%2849555597346%29.jpg
+https://creativecommons.org/licenses/by/2.0/deed.en
