@@ -10,114 +10,180 @@
 <meta property="og:description" content="Que nada apague tu luz. Una película de 96 segundos para quienes llevan Salamanca dentro.">
 <meta property="og:image" content="https://www.iaparafilmmakers.es/estrella/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El árbol de luces en la Plaza Mayor de Salamanca">
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg">
-<link rel="preload" href="/estrella/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/estrella/film.css">
+<link rel="preload" href="/estrella/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estrella/film.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"La primera estrella. Cómo encendí Salamanca en 3D","datePublished":"2026-12-12T10:00:00+01:00","author":{"@type":"Person","name":"Alberto Martín","url":"https://www.instagram.com/amartinro/"},"image":"https://www.iaparafilmmakers.es/estrella/portada.jpg","video":{"@type":"VideoObject","name":"La primera estrella","description":"Un vuelo de Navidad por Salamanca en un plano secuencia de animación 3D.","contentUrl":"https://www.iaparafilmmakers.es/estrella/pelicula.mp4","thumbnailUrl":"https://www.iaparafilmmakers.es/estrella/portada.jpg","uploadDate":"2026-12-12T10:00:00+01:00","duration":"PT1M36S"}}</script>
-</head><body>
-<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
-<path id="star" d="M16 0 17.4 12.5 26 6 19.5 14.6 32 16 19.5 17.4 26 26 17.4 19.5 16 32 14.6 19.5 6 26 12.5 17.4 0 16 12.5 14.6 6 6 14.6 12.5Z"/>
-<path id="arrow" d="M5 19 19 5M6 5H19V18" stroke="currentColor" stroke-width="1.5" fill="none"/>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0q1 14 16 16-15 2-16 16Q14 18 0 16 14 14 16 0Z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 13v7q0 1 1 1h14q1 0 1-1v-7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="diag" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 20h16"/></symbol>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M4 9a8.6 8.6 0 1 1 0 6M4 3v6h6"/></symbol>
+<symbol id="arrows" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="filmicon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M10 4 7 9m9-5-3 5"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM9 12h6m-6 4h6M14 3v5h5"/></symbol>
 </defs></svg>
 <div id="progress"></div>
-<header><a class="brand" href="/">IA <span>para</span> Filmmakers</a><nav><a href="#proceso">Cómo se hizo</a><a href="#prensa">Prensa</a><button class="share" aria-label="Compartir el corto"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 16V3m-5 5 5-5 5 5M4 13v8h16v-8"/></svg></button></nav></header>
+<header>
+<a class="brand" href="/" aria-label="IA para Filmmakers, inicio"><svg viewBox="0 0 32 32"><g stroke="currentColor" stroke-width="2.4"><path d="M16 2v10m0 8v10M2 16h10m8 0h10M6 6l7 7m6 6 7 7M6 26l7-7m6-6 7-7"/></g></svg>IA para Filmmakers</a>
+<nav><a href="#proceso">Proceso</a><a href="#vuelo">El vuelo</a><a href="#prensa">Prensa</a><button class="share" aria-label="Compartir el corto"><svg><use href="#share"/></svg><span>Compartir</span></button></nav>
+</header>
 <main>
 <section class="hero" id="inicio">
-<div id="scene"><img src="/estrella/plaza.webp" fetchpriority="high" alt="El árbol de luz sobre la multitud en la Plaza Mayor de Salamanca"><div id="dust"></div></div>
+<div id="scene" aria-hidden="true">
+<picture><source media="(max-aspect-ratio:4/5)" srcset="/estrella/plaza-v.jpg"><img fetchpriority="high" src="/estrella/plaza-h.jpg" alt=""></picture>
+<video muted playsinline loop preload="none"></video>
+</div>
 <div class="intro">
-<div class="eyebrow"><svg viewBox="0 0 32 32"><use href="#star"/></svg> Salamanca &nbsp;·&nbsp; Navidad 2026</div>
+<div class="kicker"><svg><use href="#star"/></svg> Salamanca <span></span> Navidad 2026</div>
 <h1>La primera<br><em>estrella</em></h1>
 <p>Un cortometraje de <a href="#autor">Alberto Martín</a></p>
-<a class="play" data-film href="/estrella/pelicula.mp4"><i>▶</i> Ver el corto <small>01:36</small></a>
+<a class="play" data-film href="/estrella/pelicula.mp4"><svg><use href="#play"/></svg>Ver el corto <small>01:36</small></a>
 </div>
-<div class="bottom"><a href="#proceso"><span>↓</span> Descubre el proceso</a><span>Salamanca &nbsp; / &nbsp; Plaza Mayor</span></div>
+<div class="bottom">
+<a href="#proceso" class="explore"><svg><use href="#down"/></svg>Cómo se hizo</a>
+<div class="stages">
+<span id="caption" aria-live="polite">Plaza Mayor</span>
+<div class="thumbs">
+<button data-shot="plaza" aria-pressed="true" aria-label="Plaza Mayor"><img src="/estrella/plaza-h.jpg" alt=""></button>
+<button data-shot="clerecia" aria-pressed="false" aria-label="La Clerecía"><img src="/estrella/clerecia-h.jpg" alt=""></button>
+<button data-shot="rua" aria-pressed="false" aria-label="Rúa Mayor"><img src="/estrella/rua-h.jpg" alt=""></button>
+</div>
+<button class="round" id="motion" aria-label="Pausar fondo"><svg><use href="#pause"/></svg></button>
+</div>
+</div>
 </section>
 <article id="proceso">
-<section class="story wrap reveal">
-<div class="eyebrow">Cuaderno de rodaje &nbsp; / &nbsp; 01</div>
+<section class="wrap story reveal">
+<div class="label"><span>01</span>La idea</div>
 <h2>¿Y si la Navidad entrara en Salamanca <em>por el río?</em></h2>
-<div class="columns"><p>Antes de pensar en el árbol de la Plaza, vi un arco a oscuras. Quería rozar el agua, pasar por debajo del Puente Romano y que, al salir, una pequeña luz nos llevara hasta la Catedral.</p><p>En las primeras pruebas reconocía los edificios, pero me faltaba la sensación de estar volando entre ellos. Para poder doblar una esquina sin cortar el plano, necesitaba saber qué había al otro lado de la fachada.</p></div>
+<div class="lead">
+<p>Antes de pensar en el árbol de la Plaza, vi un arco a oscuras. Quería rozar el agua, pasar por debajo del Puente Romano y que, al salir, una pequeña luz nos llevara hasta la Catedral.</p>
+<p>En las primeras pruebas reconocía los edificios, pero me faltaba la sensación de volar entre ellos. Para doblar una esquina sin cortar el plano, tenía que construir también lo que quedaba detrás de la fachada.</p>
+</div>
 </section>
-<figure class="wide reveal"><img loading="lazy" src="/estrella/puente.webp" alt="La primera luz traza el arco del Puente Romano sobre su reflejo en el río"><figcaption>00:01,5 &nbsp; / &nbsp; Puente Romano <span>El punto de partida</span></figcaption></figure>
-<section class="wrap reveal">
-<div class="eyebrow">02 &nbsp; / &nbsp; Reconstrucción</div>
-<h2>Lo que una foto <em>no cuenta.</em></h2>
-<div class="columns"><p>Empecé con 149 fotografías repartidas en ocho grupos. Con COLMAP busqué puntos que se repetían en varias tomas. Una esquina, una cornisa o el borde de un balcón me servían para situar cada cámara y estimar la profundidad.</p><p>En el Ayuntamiento, las zonas sin datos se ven como agujeros. Me interesaban tanto como las partes bien resueltas. Esos huecos me decían hasta dónde podía mover la cámara antes de tener que reconstruir algo a mano.</p></div>
+<figure class="bridge reveal">
+<img src="/estrella/puente.webp" width="1080" height="608" alt="La primera luz traza un arco en el Puente Romano sobre su reflejo en el río">
+<figcaption><span>Puente Romano</span><button class="cue" data-film data-at="0" aria-label="Ver el paso por el puente"><svg><use href="#play"/></svg>00:00</button></figcaption>
+</figure>
+<section class="wrap chapter" id="modelos">
+<div class="label"><span>02</span>Fotogrametría</div>
+<div class="pair reveal">
+<h2>La ciudad detrás <em>de la foto.</em></h2>
+<p>Reuní 149 fotografías en ocho grupos. Con COLMAP busqué puntos que se repetían en varias tomas. Una esquina o el borde de un balcón me servían para situar cada cámara y estimar la profundidad.</p>
+</div>
+<div class="workbench reveal">
 <div class="compare">
-<img loading="lazy" src="/estrella/geo.webp" alt="Mapa de puntos del Ayuntamiento reproyectados sobre la foto">
-<img loading="lazy" src="/estrella/foto.webp" alt="Fotografía de referencia del Ayuntamiento de Aly Jentges">
-<b>Fotografía</b><b>Geometría</b><i>↔</i>
+<img loading="lazy" src="/estrella/geo.webp" width="1120" height="700" alt="Geometría del Ayuntamiento reproyectada sobre la fotografía">
+<img loading="lazy" src="/estrella/foto.webp" width="1120" height="700" alt="El Ayuntamiento fotografiado por Aly Jentges">
+<b>Fotografía</b><b>Geometría</b><i><svg><use href="#arrows"/></svg></i>
 <input type="range" min="0" max="100" value="48" aria-label="Proporción de fotografía sobre geometría">
 </div>
-<figcaption>Desliza para comparar <a href="/estrella/creditos.txt">Aly Jentges · Wikimedia Commons</a></figcaption>
-</section>
-<section class="darkroom">
-<div class="wrap">
-<div class="eyebrow">Archivo &nbsp; / &nbsp; Primeros modelos de Blender</div>
-<div class="model"><canvas id="wall" tabindex="0" aria-label="Relieve 3D del Ayuntamiento, gira con el dedo o las flechas"></canvas></div>
-<figcaption>Ayuntamiento &nbsp; · &nbsp; 54.000 puntos de muestra <button data-reset="wall">Restablecer giro ↺</button></figcaption>
-<p class="hint">Arrastra en horizontal o usa las flechas para girar el relieve.</p>
-<div class="studies">
-<figure><img loading="lazy" src="/estrella/arco.webp" alt="Nube incompleta del puente"><figcaption>Puente Romano</figcaption></figure>
-<figure><img loading="lazy" src="/estrella/catedral.webp" alt="Estudio inicial de la Catedral"><figcaption>Catedral Nueva</figcaption></figure>
-<figure><img loading="lazy" src="/estrella/torres.webp" alt="Torres de la Clerecía en la primera reconstrucción"><figcaption>La Clerecía</figcaption></figure>
+<div class="under"><span>Desliza para comparar</span><a href="/estrella/creditos.txt">Aly Jentges · Wikimedia Commons <svg><use href="#diag"/></svg></a></div>
 </div>
-<p class="aside">El primer modelo del puente apenas permitía ver el interior del arco. Para atravesarlo hubo que construir la piedra. En la escena final, 7.493 piezas reciben la luz de forma independiente.</p>
-</div></section>
-<section class="wrap reveal">
-<div class="eyebrow">03 &nbsp; / &nbsp; Dirección y código</div>
-<h2>Una ciudad al ritmo <em>del violín.</em></h2>
-<div class="columns"><p>En Blender tracé el vuelo. Usé datos LiDAR del territorio para dar volumen al horizonte y ajusté las distancias entre monumentos para que cupieran en 96 segundos. Esta Salamanca tiene su propia escala.</p><p>Con Codex fui convirtiendo decisiones de dirección en código. Python me permitió ajustar la cámara a los acentos de Clejan. Los programas que calculan la luz en la tarjeta gráfica calculaban en cada fotograma qué partes de la piedra eran visibles desde la estrella.</p></div>
-</section>
-<figure class="plans">
-<div class="eyebrow">Bocetos de movimiento &nbsp; / &nbsp; Vista desde arriba</div>
-<svg id="map" role="img" aria-label="Comparación de las trayectorias de cámara y estrella en tres tramos del recorrido" viewBox="0 0 960 300"></svg>
-<figcaption><span><b>━━</b> Cámara &nbsp; &nbsp; <b>━━</b> Estrella</span><span>Trazados a partir de la escena 3D</span></figcaption>
+<div class="studio reveal">
+<div class="studioText">
+<h3>Modelos <em>3D</em></h3>
+<p>Los huecos de la malla me decían hasta dónde podía mover la cámara. En el puente, por ejemplo, apenas se veía el interior del arco. Por eso, junto a las primeras pruebas de las fachadas, puedes girar tres arcos del modelo que reconstruí piedra a piedra.</p>
+<div class="pick" aria-label="Elegir modelo">
+<button data-model="0" aria-pressed="true">Ayuntamiento</button>
+<button data-model="1" aria-pressed="false">Catedral Nueva</button>
+<button data-model="2" aria-pressed="false">La Clerecía</button>
+<button data-model="3" aria-pressed="false">Puente Romano</button>
+</div>
+</div>
+<figure class="instrument">
+<div class="toolbar"><span id="modelname" aria-live="polite">Ayuntamiento</span><button class="round" data-reset="wall" aria-label="Centrar modelo"><svg><use href="#rotate"/></svg></button></div>
+<div class="model"><canvas id="wall" tabindex="0" aria-label="Modelo 3D del Ayuntamiento, gira con el dedo o las flechas"></canvas></div>
+<figcaption class="under"><span><svg><use href="#arrows"/></svg>Arrastra para girar</span><span>54.000 puntos</span></figcaption>
 </figure>
-<section id="journey"><div class="sticky">
+</div>
+</section>
+<section class="wrap chapter" id="vuelo">
+<div class="label"><span>03</span>Dirección y código</div>
+<div class="pair reveal">
+<h2>Un vuelo al ritmo <em>del violín.</em></h2>
+<p>En Blender tracé el recorrido y con datos LiDAR di volumen al horizonte. Acorté las distancias para unirlo todo en 96 segundos. Con ayuda de Codex escribí el código en Python que ajusta el movimiento a los acentos de la música de Clejan.</p>
+</div>
+<div class="plans reveal">
+<h3>Bocetos de movimiento</h3>
+<div class="planGrid" id="map" aria-label="Recorrido de la cámara y de la estrella en tres tramos"></div>
+<div class="under"><span class="legend"><i></i>Cámara <i></i>Estrella</span><span>Vista cenital</span></div>
+</div>
+</section>
+<section id="journey" aria-label="Explorar la película con el desplazamiento">
+<div class="sticky"><div class="timeline">
 <div class="flight">
 <img id="frame" loading="lazy" src="/estrella/roll0.webp" alt="Fotograma del vuelo virtual por Salamanca">
-<div class="shot"><small id="tc">00:00</small><strong id="place">El Tormes</strong><button id="jump" data-film>▶ Ver desde aquí</button></div>
+<div class="shot"><small id="tc">00:00</small><strong id="place">El Tormes</strong><button id="jump" class="cue" data-film><svg><use href="#play"/></svg>Ver desde aquí</button></div>
 </div>
 <div class="chart">
-<div><span>Altura de cámara en la escena</span><output id="height">1,2 m</output></div>
+<div><span>Altura de la cámara</span><output id="height">1,2 m</output></div>
 <svg viewBox="0 0 960 86" preserveAspectRatio="none" role="img" aria-label="Perfil de altura de la cámara virtual desde el río hasta el cielo"><path id="graph"/><path id="trace" pathLength="1"/><path id="cursor"/></svg>
 <input type="range" min="0" max="95" step=".2" value="0" aria-label="Recorrer el vuelo en segundos" id="seek">
-<div class="chartfoot"><span>00:00 &nbsp; Tormes</span><span>Desplázate o arrastra</span><span>01:35 &nbsp; Firma</span></div>
-</div></div></section>
-<section class="wrap duo reveal">
-<div><div class="eyebrow">04 &nbsp; / &nbsp; Orfebrería</div>
-<h2>Ocho guiños <br><em>muy charros.</em></h2>
-<p>Las guirnaldas tenían estrellas y copos. Podían ser de cualquier ciudad. Decidí cambiar ocho de aquellas estrellas por botones charros.</p>
-<p>Construí la filigrana con dos aros, ocho esferas alrededor de la central y 1.971 puntos de luz por pieza. El primero se ve camino del Patio de Escuelas. Hay otros cuatro en la bajada por la Rúa.</p>
-<button class="line" data-film data-at="19">Buscar el primero en el corto ↗</button></div>
-<figure><div class="jewel"><canvas id="button3d" tabindex="0" aria-label="Botón charro de luz en 3D, gira con el dedo o las flechas"></canvas></div><figcaption>Arrastra para girar <button data-reset="button3d">Restablecer ↺</button></figcaption></figure>
-</section>
-<div class="stills reveal"><figure><img loading="lazy" src="/estrella/conchas.webp" alt="Botón charro ante la Casa de las Conchas"><figcaption>00:34 &nbsp; Casa de las Conchas</figcaption></figure><figure><img loading="lazy" src="/estrella/rua.webp" alt="Descenso sobre las guirnaldas de la Rúa"><figcaption>00:56 &nbsp; Rúa Mayor</figcaption></figure></div>
-<section class="wrap reveal"><div class="eyebrow">05 &nbsp; / &nbsp; La última toma</div><h2>Antes de encender, <em>apagar.</em></h2>
-<div class="columns"><p>En una de las últimas pruebas pedí menos luz. Después, todavía menos. Si la fachada ya brillaba antes de que llegara la estrella, el encendido apenas cambiaba lo que sentíamos al verla.</p><p>Al final la estrella deja de iluminar edificios y escribe. Son 59 trazos entre la frase, la firma y el nombre de usuario. Mientras la Plaza se desenfoca, el arpa y las cuerdas recogen las últimas notas del violín.</p></div></section>
-<section class="outro"><img loading="lazy" src="/estrella/cielo.webp" alt="La estrella se eleva sobre el Ayuntamiento iluminado">
-<div class="reveal"><h2>Que nada apague <em>tu luz.</em></h2><button class="play share"><i>↗</i> Compartir el corto</button></div></section>
-</article>
-<section class="wrap" id="autor"><div class="author">
-<img loading="lazy" src="/alberto-rodaje-exterior.webp" alt="Alberto Martín en un rodaje">
-<div><div class="eyebrow">Idea y dirección</div><h2>Alberto Martín</h2><p>Soy fotógrafo y realizador. En IA para Filmmakers comparto cómo incorporo la inteligencia artificial a mi trabajo, desde la primera prueba de cámara hasta el último fotograma.</p><a class="line" href="https://www.instagram.com/amartinro/">@amartinro ↗</a> <a class="line" href="/contacto">Contacto ↗</a></div>
-</div></section>
-<section id="prensa"><div class="wrap">
-<div class="eyebrow">Sala de prensa</div>
-<h2>La película <em>en detalle.</em></h2>
-<p>Para ilustrar la noticia, descarga los fotogramas y el extracto sin música. Para compartir la película con su banda sonora, enlaza esta página.</p>
-<div class="downloads">
-<a download href="/estrella/prensa.zip">Kit de prensa <small>6 fotos, textos y créditos · ZIP ↓</small></a>
-<a download href="/estrella/dossier.pdf">Dossier de la película <small>PDF ↓</small></a>
-<a download href="/estrella/nota-de-prensa.txt">Nota de prensa <small>TXT ↓</small></a>
-<a download href="/estrella/plaza-prensa.mp4">Encendido de la Plaza Mayor <small>8 s sin sonido · MP4 ↓</small></a>
-<a href="/estrella/creditos.txt">Fuentes y créditos <small>TXT ↗</small></a>
+<div class="chartfoot"><span>00:00</span><span>Desplázate o arrastra</span><span>01:35</span></div>
 </div>
-<p class="credits">Recreación artística de Salamanca. Música de Clejan, «Lutier’s Carol (Instrumental)», con licencia de Audiio. Datos de PNOA LiDAR 2019 y PNOA 2023, CC BY 4.0 scne.es. Fotografías de Wikimedia Commons. Entre las licencias de las fotografías adaptadas figura <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Consulta los créditos para la atribución por autor y las condiciones de cada fuente.</p>
-<a class="line" href="mailto:alberto@tuvideopromocional.es">Entrevistas y consultas ↗</a></div></section>
+</div></div>
+</section>
+<section class="wrap chapter" id="orfebreria">
+<div class="label"><span>04</span>Orfebrería</div>
+<div class="duo reveal">
+<div><h2>Ocho guiños <em>muy charros.</em></h2>
+<p>Las guirnaldas tenían estrellas y copos. Podían ser de cualquier ciudad. Decidí cambiar ocho estrellas por botones charros.</p>
+<p>Para dibujar la filigrana usé dos aros, ocho esferas alrededor de la central y 1.971 puntos de luz. El primero se ve camino del Patio de Escuelas. ¿Lo encuentras?</p>
+<button class="line" data-film data-at="19"><svg><use href="#play"/></svg> Buscarlo en el corto</button></div>
+<figure class="instrument jewelbox"><div class="toolbar"><span>Botón charro</span><button class="round" data-reset="button3d" aria-label="Centrar botón"><svg><use href="#rotate"/></svg></button></div>
+<div class="jewel"><canvas id="button3d" tabindex="0" aria-label="Botón charro de luz en 3D, gira con el dedo o las flechas"></canvas></div>
+<figcaption class="under"><span><svg><use href="#arrows"/></svg>Arrastra para girar</span><span>1.971 luces</span></figcaption></figure>
+</div>
+<div class="stills reveal">
+<figure><img loading="lazy" width="1080" height="608" src="/estrella/conchas.webp" alt="Botón charro ante la Casa de las Conchas"><figcaption>Casa de las Conchas<button data-film data-at="33" class="cue"><svg><use href="#play"/></svg>00:33</button></figcaption></figure>
+<figure><img loading="lazy" width="1080" height="608" src="/estrella/rua.webp" alt="Descenso sobre las guirnaldas de la Rúa"><figcaption>Rúa Mayor<button data-film data-at="56" class="cue"><svg><use href="#play"/></svg>00:56</button></figcaption></figure>
+</div>
+</section>
+<section class="wrap chapter">
+<div class="label"><span>05</span>El desenlace</div>
+<div class="pair reveal"><h2>Antes de encender, <em>apagar.</em></h2>
+<div><p>En una de las últimas pruebas pedí menos luz. Después, todavía menos. Si la fachada ya brillaba antes de que llegara la estrella, se perdía la emoción de verla despertar.</p>
+<p>Para el final, convertí la estrella en una pluma. Son 59 trazos entre la frase, la firma y el nombre de usuario. Mientras la Plaza se desenfoca, el arpa y las cuerdas recogen las últimas notas del violín.</p></div></div>
+</section>
+<section class="outro">
+<img loading="lazy" src="/estrella/cielo.webp" alt="La estrella se eleva sobre el Ayuntamiento iluminado">
+<div class="reveal"><h2>Que nada apague <em>tu luz.</em></h2><button class="play share"><svg><use href="#share"/></svg>Compartir el corto</button></div>
+</section>
+</article>
+<section class="wrap author reveal" id="autor">
+<img loading="lazy" src="/perfil-alberto-v2.jpg" width="512" height="512" alt="Alberto Martín con su cámara">
+<div><div class="kicker">Idea y dirección</div><h2>Alberto Martín</h2><p>Soy fotógrafo y realizador. En IA para Filmmakers comparto cómo incorporo la inteligencia artificial a mi trabajo, desde la primera prueba de cámara hasta el último fotograma.</p>
+<a class="line" href="https://www.instagram.com/amartinro/">@amartinro <svg><use href="#diag"/></svg></a><a class="line" href="/contacto">Contacto <svg><use href="#diag"/></svg></a></div>
+</section>
+<section id="prensa" class="wrap chapter">
+<div class="label"><span>06</span>Sala de prensa</div>
+<div class="pressbody">
+<div><h2>Material de <em>prensa.</em></h2>
+<p>El kit incluye seis fotogramas, el dossier, la nota de prensa y los créditos. Para publicar la película con música, comparte el enlace a esta página.</p>
+<a download class="play" href="/estrella/prensa.zip"><svg><use href="#download"/></svg>Descargar el kit<small>ZIP · 5 MB</small></a></div>
+<div class="downloads">
+<a download href="/estrella/dossier.pdf"><svg><use href="#file"/></svg>Dossier de la película <small>PDF</small><svg><use href="#download"/></svg></a>
+<a download href="/estrella/nota-de-prensa.txt"><svg><use href="#file"/></svg>Nota de prensa <small>TXT</small><svg><use href="#download"/></svg></a>
+<a download href="/estrella/plaza-prensa.mp4"><svg><use href="#filmicon"/></svg>La Plaza sin música <small>8 s · MP4</small><svg><use href="#download"/></svg></a>
+<a href="/estrella/creditos.txt"><svg><use href="#file"/></svg>Fuentes y créditos <small>TXT</small><svg><use href="#diag"/></svg></a>
+<a class="line" href="mailto:alberto@tuvideopromocional.es">Entrevistas y consultas <svg><use href="#diag"/></svg></a>
+</div></div>
+<details><summary>Créditos y licencias</summary>
+<p>Recreación artística de Salamanca. Música de Clejan, «Lutier’s Carol (Instrumental)», con licencia de Audiio. Datos de PNOA LiDAR 2019 y PNOA 2023, CC BY 4.0 scne.es. Fotografías de Wikimedia Commons. Entre las licencias de las fotografías adaptadas figura <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Consulta los <a href="/estrella/creditos.txt">créditos completos</a> para la atribución por autor y las condiciones de cada fuente.</p></details>
+</section>
 </main>
-<footer><a href="/">IA para Filmmakers</a><a href="/privacidad">Privacidad</a><a href="#inicio">Volver arriba ↑</a></footer>
-<dialog id="cinema" aria-label="La primera estrella"><div class="tools"><button id="switch">Cambiar formato</button><button class="share">Compartir ↗</button><button id="close" aria-label="Cerrar película">Cerrar ✕</button></div>
+<footer><a href="/">IA para Filmmakers</a><a href="/privacidad">Privacidad</a><a href="#inicio">Volver arriba <svg><use href="#down"/></svg></a></footer>
+<dialog id="cinema" aria-label="La primera estrella">
+<div class="tools"><button id="switch">Cambiar formato</button><button class="share">Compartir <svg><use href="#share"/></svg></button><button id="close" class="round" aria-label="Cerrar película"><svg><use href="#x"/></svg></button></div>
 <video controls playsinline preload="none" poster="/estrella/plaza.webp" aria-label="La primera estrella, cortometraje musical de animación sin diálogo"><track kind="captions" src="/estrella/sonido.vtt" srclang="es" label="Español"></video></dialog>
 <dialog id="sharing" aria-label="Compartir el corto"><button class="exit" aria-label="Cerrar opciones">✕</button><h2>Para quien lleva <em>Salamanca dentro.</em></h2><a class="play" target="_blank" rel="noopener" href="https://wa.me/?text=Que%20nada%20apague%20tu%20luz.%20Una%20estrella%20recorre%20Salamanca%20%E2%9C%A8%20https%3A%2F%2Fwww.iaparafilmmakers.es%2Fla-primera-estrella">Enviar por WhatsApp</a><button class="line" id="copy">Copiar enlace</button></dialog>
-<script src="/estrella/film.js" defer></script></body></html>
+<script src="/estrella/film.js?v=3" defer></script></body></html>
