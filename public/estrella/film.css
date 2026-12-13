@@ -321,3 +321,5 @@ h1{white-space:nowrap}
 .loop .quiet[aria-label^="Reanudar"]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid currentColor;border-right:0;margin-left:2px}
 
 #openyt[hidden]{display:none}
+
+#premiere time{font-variant-numeric:tabular-nums;letter-spacing:.04em}#premiere a{letter-spacing:.09em}#premiere a:hover{text-decoration:underline;text-underline-offset:5px}

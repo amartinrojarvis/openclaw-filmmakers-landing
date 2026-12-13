@@ -291,9 +291,31 @@ motionLabel()
 
 
 // A scheduled upload is private until release. Use the local cut during that window.
+const premiereTime=Date.parse('2026-12-13T20:00:00+01:00')
+if(Date.now()<premiereTime){
+ const label=$('#premiere'),old=Array.from(label.childNodes)
+ const link=document.createElement('a')
+ link.href=$('#ytmain').href
+ link.setAttribute('aria-label','Activar recordatorio en YouTube para el estreno del 13 de diciembre a las 20:00, hora de Madrid')
+ const timer=document.createElement('time')
+ link.append('Estreno en YouTube · ',timer,' ↗')
+ label.replaceChildren(link)
+ $('#ytmain').textContent='Activar recordatorio en YouTube ↗'
+ function countdown(){
+  const seconds=Math.ceil((premiereTime-Date.now())/1000)
+  if(seconds<=0){
+   label.replaceChildren(...old)
+   $('#ytmain').textContent='Película en YouTube ↗'
+   return
+  }
+  timer.textContent=[Math.floor(seconds/3600),Math.floor(seconds/60)%60,seconds%60].map(x=>String(x).padStart(2,'0')).join(':')
+  setTimeout(countdown,1000)
+ }
+ countdown()
+}
 function updateLinks(){
  const now=Date.now()-120000
- if(now>=Date.parse('2026-12-13T20:00:00+01:00'))$('#ytmain').style.removeProperty('display')
+
  all('.movie[data-live]').forEach(a=>{
   if(now>=Date.parse(a.dataset.live))a.href='https://youtu.be/'+a.dataset.wide
  })
