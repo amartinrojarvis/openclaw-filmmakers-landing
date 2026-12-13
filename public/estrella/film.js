@@ -290,8 +290,19 @@ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;syncPreview()}
 motionLabel()
 
 
+// A scheduled upload is private until release. Use the local cut during that window.
+function updateLinks(){
+ const now=Date.now()-120000
+ if(now>=Date.parse('2026-12-13T20:00:00+01:00'))$('#ytmain').style.removeProperty('display')
+ all('.movie[data-live]').forEach(a=>{
+  if(now>=Date.parse(a.dataset.live))a.href='https://youtu.be/'+a.dataset.wide
+ })
+}
+updateLinks()
+document.addEventListener('visibilitychange',updateLinks)
 function showPiece(link,tall){
- const id=tall?link.dataset.tall:link.dataset.wide
+ const target=tall?link.dataset.tall:link.dataset.wide
+ const id=link.dataset.live&&Date.now()<Date.parse(link.dataset.live)+120000&&target===link.dataset.wide?link.dataset.local:target
  const native=id.endsWith('.mp4')
  $('#openyt').hidden=native
  if(native){
