@@ -354,6 +354,11 @@ function showPiece(link,tall){
  aspect.onclick=()=>showPiece(link,!tall)
  if(!box.open){box.showModal();syncLoops();syncPreview()}
 }
+$('.making').onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault()
+ showPiece($('#como-se-hizo .movie'),matchMedia('(orientation:portrait)').matches)
+}
 all('.movie').forEach(link=>link.onclick=e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey)return
  e.preventDefault()
