@@ -295,7 +295,7 @@ h1{white-space:nowrap}
 .postcards{padding-bottom:var(--gap)}
 #ytbox{background:#050811;width:min(1240px,96vw);border-radius:16px}#ytbox.tall{width:min(96vw,520px)}
 .ytbar{display:flex;align-items:center;justify-content:flex-end;gap:18px;padding:12px 18px;font-size:14px;color:var(--gold)}.ytbar button{font:inherit;color:white;padding:8px 0}.ytbar #aspect{margin-right:auto}
-#mount iframe{width:100%;display:block;border:0;aspect-ratio:16/9;max-height:calc(95dvh - 70px)}.tall #mount iframe{aspect-ratio:9/16}
+#mount :is(iframe,video){width:100%;display:block;border:0;aspect-ratio:16/9;max-height:calc(95dvh - 70px)}.tall #mount :is(iframe,video){aspect-ratio:9/16}
 #autor{border-top:1px solid var(--rule)}
 @media(max-width:950px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.movieBlock{grid-template-columns:1fr;gap:25px}.shelf .movie{aspect-ratio:1}}
 @media(max-width:600px){.shelf{gap:10px}.shelf .movie{aspect-ratio:9/15}.shelf span{display:grid;grid-template-columns:1fr auto;font-size:14px;padding:11px}.shelf strong{grid-row:2;grid-column:span 2}.shelf small{grid-column:2;grid-row:1}.movieBlock .movie span{font-size:14px;gap:8px}.movieBlock svg{width:33px;height:33px;padding:10px}.ytbar{font-size:12px;gap:13px}.intro p{max-width:90%}}
@@ -319,3 +319,5 @@ h1{white-space:nowrap}
 .loop .quiet svg{display:none}
 .loop .quiet::before{content:'';box-sizing:border-box;width:10px;height:13px;border-inline:3px solid currentColor}
 .loop .quiet[aria-label^="Reanudar"]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid currentColor;border-right:0;margin-left:2px}
+
+#openyt[hidden]{display:none}

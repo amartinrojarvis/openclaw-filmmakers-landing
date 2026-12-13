@@ -292,14 +292,25 @@ motionLabel()
 
 function showPiece(link,tall){
  const id=tall?link.dataset.tall:link.dataset.wide
- const iframe=document.createElement('iframe')
- iframe.title=link.querySelector('strong').textContent
- iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&loop=1&playlist='+id+'&playsinline=1&rel=0'
- iframe.referrerPolicy='strict-origin-when-cross-origin'
- iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
- iframe.allowFullscreen=true
- slot.replaceChildren(iframe)
- $('#openyt').href='https://youtu.be/'+id
+ const native=id.endsWith('.mp4')
+ $('#openyt').hidden=native
+ if(native){
+  const v=document.createElement('video')
+  v.src=media+id
+  v.controls=v.loop=v.muted=v.playsInline=true
+  v.setAttribute('aria-label',link.querySelector('strong').textContent)
+  slot.replaceChildren(v)
+  v.play().catch(()=>{})
+ }else{
+  const iframe=document.createElement('iframe')
+  iframe.title=link.querySelector('strong').textContent
+  iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&loop=1&playlist='+id+'&playsinline=1&rel=0'
+  iframe.referrerPolicy='strict-origin-when-cross-origin'
+  iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+  iframe.allowFullscreen=true
+  slot.replaceChildren(iframe)
+  $('#openyt').href='https://youtu.be/'+id
+ }
  box.classList.toggle('tall',tall)
  aspect.hidden=link.dataset.tall===link.dataset.wide
  aspect.textContent=tall?'Ver horizontal':'Ver vertical'
@@ -331,7 +342,7 @@ function syncLoop(item){
  if(!run){video.pause();return}
  if(!video.hasAttribute('src')){
   const large=link.clientWidth*devicePixelRatio>960&&!navigator.connection?.saveData&&['02','03'].includes(item.id)
-  video.src=media+(large?'cine':'b')+item.id+'.mp4'
+  video.src=media+(large?'cine':'b')+item.id+'.mp4?v=17'
  }
  video.muted=true
  video.play().catch(e=>{if(e.name!=='AbortError'&&!item.paused){item.paused=true;syncLoop(item)}})
