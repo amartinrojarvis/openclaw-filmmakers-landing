@@ -115,7 +115,7 @@ canvas{height:100%;width:100%;touch-action:pan-y;cursor:grab}canvas:active{curso
 .sticky{height:100svh;position:sticky;top:0;display:grid;align-content:center;justify-items:center}
 .timeline{width:min(86%,1240px,121svh);padding:10px;border-color:#ffffff20}
 .flight{aspect-ratio:16/9;background:#07101e;border-radius:calc(var(--round) - 6px)}
-#frame{height:400%;width:400%;max-width:none;position:absolute;top:0;left:0}
+#frame{display:block;height:100%;width:100%;position:absolute;inset:0;object-fit:contain;pointer-events:none}
 .shot{position:absolute;inset:auto 0 0;padding:16% 4% 4%;display:grid;grid-template-columns:1fr auto;align-items:center;background:linear-gradient(transparent,#030a15e3)}
 .shot strong{font-size:clamp(28px,3.4vw,58px);letter-spacing:-.05em;line-height:1.2}.shot small{grid-column:span 2;color:var(--gold);margin-bottom:9px;font-size:14px;letter-spacing:.07em}
 .chart{color:var(--mist);margin:18px 2% 12px;position:relative}.chart>svg{width:100%;height:min(9vh,86px);stroke-width:2;stroke:#506882;overflow:visible;margin:6px 0}

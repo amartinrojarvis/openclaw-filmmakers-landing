@@ -52,8 +52,30 @@ if(!reduced){
 const shots=[[0,'El Tormes'],[5,'Tras el arco'],[12,'Catedral Nueva'],[16,'La torre'],[21,'Patio de Escuelas'],[26,'Universidad'],[34,'Casa de las Conchas'],[41,'La Clerecía'],[48,'Sobre las torres'],[54,'Rúa Mayor'],[59,'Las guirnaldas'],[64,'El Corrillo'],[69,'Plaza Mayor'],[73,'El encendido'],[80,'Ayuntamiento'],[85,'Sobre los tejados'],[95,'La dedicatoria']]
 let flight=[],current=-1,manual=false,raf=0
 const layout=matchMedia('(max-aspect-ratio:4/5)')
-const sheet=()=>layout.matches?'portrait':'roll'
 const chart=$('#seek'), section=$('#journey'), frame=$('#frame')
+// Five exact samples per second from the 50 fps masters. Only one seek in flight.
+let wanted=0,source='',nearby=false
+function seekFrame(){
+ if(!frame.readyState||frame.seeking||Math.abs(frame.currentTime-wanted)<.01)return
+ frame.currentTime=wanted
+}
+function prepareFlight(){
+ const side=layout.matches?'v':'h'
+ if(side===source)return
+ source=side
+ frame.poster=media+'viaje-'+side+'.jpg'
+ frame.preload='auto'
+ frame.src=media+'viaje-'+side+'.mp4'
+ frame.load()
+}
+frame.addEventListener('loadedmetadata',seekFrame)
+frame.addEventListener('loadeddata',seekFrame)
+frame.addEventListener('seeked',seekFrame)
+frame.addEventListener('error',()=>{
+ if(frame.getAttribute('src')===media+'viaje-'+source+'.mp4'){
+  frame.src=media+(source==='v'?'vertical':'pelicula')+'.mp4'
+ }
+})
 function scrub(time){
  time=clamp(time,0,95)
  let i=0
@@ -62,13 +84,11 @@ function scrub(time){
   current=i
   const [,place]=shots[i]
 
-  frame.alt=place+' en el vuelo de La primera estrella'
+  frame.setAttribute('aria-label',place+' en el vuelo de La primera estrella')
   $('#place').textContent=place
  }
- const index=Math.round(time*2)
- const next=media+sheet()+Math.floor(index/16)+'.webp'
- if(frame.getAttribute('src')!==next)frame.src=next
- frame.style.transform='translate('+(-25*(index%4))+'%,'+(-25*(Math.floor(index/4)%4))+'%)'
+ wanted=Math.floor(time*5+.0001)/5+.04
+ if(nearby||manual){prepareFlight();seekFrame()}
  const stamp=Math.floor(time)
  $('#tc').textContent='0'+Math.floor(stamp/60)+':'+String(stamp%60).padStart(2,'0')
  $('#jump').dataset.at=String(time)
@@ -87,7 +107,7 @@ fetch(media+'camara.json').then(r=>r.json()).then(data=>{
  const d=data.slice(0,476).map((a,i)=>(i?'L':'M')+i*2+' '+(85-a[2]*2.1)).join('')
  $('#graph').setAttribute('d',d);$('#trace').setAttribute('d',d);scrub(+chart.value)
 })
-layout.addEventListener('change',()=>scrub(+chart.value))
+layout.addEventListener('change',()=>{scrub(+chart.value);schedule()})
 chart.oninput=()=>{manual=true;scrub(+chart.value)}
 function update(){
  raf=0
@@ -102,11 +122,11 @@ function update(){
 function schedule(){if(!raf)raf=requestAnimationFrame(update)}
 addEventListener('scroll',()=>{manual=false;schedule()},{passive:true})
 addEventListener('resize',schedule);update()
-const warm=new IntersectionObserver(entries=>{
- if(!entries.some(i=>i.isIntersecting))return
- warm.disconnect()
- for(let i=0;i<12;i++){const im=new Image();im.src=media+sheet()+i+'.webp'}
-},{rootMargin:'450px'})
+// Load only the relevant orientation, shortly before it comes into view.
+const warm=new IntersectionObserver(([entry])=>{
+ nearby=entry.isIntersecting
+ if(nearby){prepareFlight();seekFrame();schedule()}
+},{rootMargin:navigator.connection?.saveData?'0px':'1200px 0px'})
 warm.observe(section)
 // Perspective projection of samples taken from the production meshes.
 function model(id,jewel){
