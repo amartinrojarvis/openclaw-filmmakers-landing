@@ -326,7 +326,11 @@ function showPiece(link,tall){
  const target=tall?link.dataset.tall:link.dataset.wide
  const id=link.dataset.live&&Date.now()<Date.parse(link.dataset.live)+120000&&target===link.dataset.wide?link.dataset.local:target
  const native=id.endsWith('.mp4')
- $('#openyt').hidden=native
+ const external=tall?link.dataset.shorts:link.dataset.youtube
+ const scheduled=external==='Xp8o5cAE5dA' && Date.now()<Date.parse('2026-12-15T19:32:00+01:00')
+ $('#openyt').hidden=native&&(!external||scheduled)
+ if(native&&external&&!scheduled)$('#openyt').href='https://youtu.be/'+external
+ else if(native)$('#openyt').removeAttribute('href')
  if(native){
   const v=document.createElement('video')
   v.src=media+id
