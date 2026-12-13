@@ -299,3 +299,23 @@ h1{white-space:nowrap}
 #autor{border-top:1px solid var(--rule)}
 @media(max-width:950px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.movieBlock{grid-template-columns:1fr;gap:25px}.shelf .movie{aspect-ratio:1}}
 @media(max-width:600px){.shelf{gap:10px}.shelf .movie{aspect-ratio:9/15}.shelf span{display:grid;grid-template-columns:1fr auto;font-size:14px;padding:11px}.shelf strong{grid-row:2;grid-column:span 2}.shelf small{grid-column:2;grid-row:1}.movieBlock .movie span{font-size:14px;gap:8px}.movieBlock svg{width:33px;height:33px;padding:10px}.ytbar{font-size:12px;gap:13px}.intro p{max-width:90%}}
+
+.loop{position:relative;min-width:0}
+.loop video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .32s;z-index:-1}
+.loop video.playing{opacity:1}
+.loop .quiet{position:absolute;right:10px;top:10px;width:36px;height:36px;background:#0509149c;z-index:1}
+.loop .quiet svg{height:14px;width:14px}
+.loop .movie span{position:relative;inset:auto;padding:14px 0 0;background:none}
+.loop .movie{overflow:visible;aspect-ratio:auto}
+.loop .movie:after{display:none}
+.loop .movie img,.loop video{position:absolute;top:0;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--round)}
+.loop .movie:hover img{transform:none}
+.loop .movie:before{display:block;content:'';aspect-ratio:16/9}
+.shelf .loop .movie:before,.shelf .loop .movie img,.shelf .loop video{aspect-ratio:9/16}
+.loop .movie span{padding:14px 10px 15px}
+.loop .movie strong{font-size:clamp(14px,1.35vw,19px)}
+@media(max-width:600px){.shelf .loop .movie span{padding:11px 8px;gap:6px}.loop .quiet{right:6px;top:6px}.shelf .loop .movie strong{font-size:13px}.loop .movie svg{width:28px;height:28px;padding:8px}}
+.loop .quiet{display:grid;place-items:center;padding:0;color:white}
+.loop .quiet svg{display:none}
+.loop .quiet::before{content:'';box-sizing:border-box;width:10px;height:13px;border-inline:3px solid currentColor}
+.loop .quiet[aria-label^="Reanudar"]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid currentColor;border-right:0;margin-left:2px}

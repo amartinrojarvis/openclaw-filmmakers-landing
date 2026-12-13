@@ -3,13 +3,14 @@ const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s)
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
 const clamp=(n,lo,hi)=>Math.max(lo,Math.min(n,hi))
 const media='/estrella/', film=$('#cinema'), player=$('#cinema video'), sharing=$('#sharing')
+const box=$('#ytbox'),slot=$('#mount'),aspect=$('#aspect')
 let portrait=false
 function play(t,vertical){
  portrait=vertical
  $('#switch').textContent=vertical?'Ver horizontal':'Ver vertical'
  player.poster=media+(portrait?'arbol':'plaza')+'.webp'
  player.src=media+(portrait?'vertical':'pelicula')+'.mp4'
- if(!film.open)film.showModal()
+ if(!film.open){player.muted=true;film.showModal();syncLoops()}
  preview.pause()
  player.currentTime=t
  player.play().catch(()=>{})
@@ -20,7 +21,7 @@ all('[data-film]').forEach(a=>a.onclick=e=>{
 })
 $('#switch').onclick=()=>play(player.currentTime,!portrait)
 $('#close').onclick=()=>film.close()
-film.onclose=()=>{player.pause();player.removeAttribute('src');player.load();syncPreview()}
+film.onclose=()=>{player.pause();player.removeAttribute('src');player.load();syncPreview();syncLoops()}
 const url=$('link[rel=canonical]').href
 all('.share').forEach(el=>el.onclick=async()=>{
  player.pause()
@@ -230,7 +231,7 @@ function motionLabel(){
  toggle.querySelector('use').setAttribute('href',paused?'#play':'#pause')
 }
 function syncPreview(){
- if(paused||!visible||document.hidden||film.open){preview.pause();return}
+ if(paused||!visible||document.hidden||film.open||box.open){preview.pause();return}
  if(!preview.hasAttribute('src'))preview.src=media+active+(ratio.matches?'-v':'-h')+'.mp4'
  preview.muted=true
  preview.play().catch(e=>{if(e.name!=='AbortError'){paused=true;motionLabel()}})
@@ -258,12 +259,12 @@ document.addEventListener('visibilitychange',syncPreview)
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;syncPreview()}).observe($('.hero'))
 motionLabel()
 
-const box=$('#ytbox'),slot=$('#mount'),aspect=$('#aspect')
+
 function showPiece(link,tall){
  const id=tall?link.dataset.tall:link.dataset.wide
  const iframe=document.createElement('iframe')
  iframe.title=link.querySelector('strong').textContent
- iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0'
+ iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&loop=1&playlist='+id+'&playsinline=1&rel=0'
  iframe.referrerPolicy='strict-origin-when-cross-origin'
  iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
  iframe.allowFullscreen=true
@@ -273,7 +274,7 @@ function showPiece(link,tall){
  aspect.hidden=link.dataset.tall===link.dataset.wide
  aspect.textContent=tall?'Ver horizontal':'Ver vertical'
  aspect.onclick=()=>showPiece(link,!tall)
- if(!box.open)box.showModal()
+ if(!box.open){box.showModal();syncLoops();syncPreview()}
 }
 all('.movie').forEach(link=>link.onclick=e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey)return
@@ -281,4 +282,44 @@ all('.movie').forEach(link=>link.onclick=e=>{
  showPiece(link,link.dataset.tall===link.dataset.wide||matchMedia('(orientation:portrait)').matches)
 })
 $('#dismiss').onclick=()=>box.close()
-box.onclose=()=>slot.replaceChildren()
+box.onclose=()=>{slot.replaceChildren();syncLoops();syncPreview()}
+
+// Previews stay on our origin. YouTube loads only after an explicit click.
+const loops=[]
+const watchLoops=new IntersectionObserver(entries=>{
+ for(const entry of entries){
+  const item=loops.find(q=>q.link===entry.target)
+  item.visible=entry.isIntersecting&&entry.intersectionRatio>=.18
+  syncLoop(item)
+ }
+},{threshold:[0,.18]})
+function syncLoop(item){
+ const {video,stop,link}=item
+ const run=item.visible&&!item.paused&&!document.hidden&&!film.open&&!box.open
+ stop.setAttribute('aria-label',(item.paused?'Reanudar ':'Pausar ')+link.querySelector('strong').textContent)
+ stop.querySelector('use').setAttribute('href',item.paused?'#play':'#pause')
+ if(!run){video.pause();return}
+ if(!video.hasAttribute('src'))video.src=media+'b'+item.id+'.mp4'
+ video.muted=true
+ video.play().catch(e=>{if(e.name!=='AbortError'&&!item.paused){item.paused=true;syncLoop(item)}})
+}
+function syncLoops(){loops.forEach(syncLoop)}
+all('.movie').forEach((link,n)=>{
+ const panel=document.createElement('div')
+ panel.className='loop'
+ link.before(panel);panel.append(link)
+ const video=document.createElement('video')
+ video.loop=video.playsInline=video.defaultMuted=video.muted=true
+ video.preload='none'
+ video.setAttribute('aria-hidden','true')
+ video.onplaying=()=>video.classList.add('playing')
+ link.prepend(video)
+ const stop=document.createElement('button')
+ stop.className='round quiet'
+ stop.innerHTML='<svg><use href="#pause"/></svg>'
+ panel.append(stop)
+ const item={link,video,stop,id:['02','03','10','09','11','12'][n],visible:false,paused:reduced||!!navigator.connection?.saveData}
+ stop.onclick=()=>{item.paused=!item.paused;syncLoop(item)}
+ loops.push(item);syncLoop(item);watchLoops.observe(link)
+})
+document.addEventListener('visibilitychange',syncLoops)
