@@ -1,18 +1,18 @@
 SALAMANCA   /   13 DE DICIEMBRE DE 2026   /   NOTA DE PRENSA
 
-Una estrella recorre Salamanca en una felicitación de Navidad de 96 segundos
+Un vuelo de 96 segundos para volver a Salamanca por Navidad
 
-Alberto Martín convierte el viaje del Tormes a la Plaza Mayor en un vídeo para quienes pasan las fiestas lejos de casa. Entre las guirnaldas se esconden ocho botones charros.
+«La primera estrella», de Alberto Martín, recorre la ciudad desde el Tormes hasta la Plaza Mayor y esconde ocho botones charros. La felicitación invita a enviársela a quienes pasarán las fiestas lejos de casa.
 
-La cámara roza el agua del Tormes y atraviesa un arco del Puente Romano. Al otro lado, una estrella ilumina la piedra de la Catedral, pasa por la Universidad y la Casa de las Conchas y baja por la Rúa Mayor. Cuando entra en la Plaza, el árbol todavía está a oscuras.
+Salamanca, 13 de diciembre de 2026. La cámara roza el Tormes, cruza un arco del Puente Romano y sigue a una estrella hasta la Catedral. De allí pasa por la Universidad, la Casa de las Conchas y la Clerecía. Cuando baja por la Rúa Mayor, la Plaza sigue a oscuras.
 
-Así empieza «La primera estrella», una felicitación navideña del fotógrafo y realizador Alberto Martín. La película invita a enviársela a la persona con la que uno querría cruzar la Plaza estas fiestas. Termina con cinco palabras. «Que nada apague tu luz».
+El fotógrafo, realizador e informático Alberto Martín firma «La primera estrella». El recorrido termina con un deseo escrito en el cielo, «Que nada apague tu luz».
 
-En este vuelo virtual, Martín ha acercado los monumentos para unirlos en un solo plano. Partió de 149 fotografías, datos de relieve y pruebas en Blender. Con ayuda de inteligencia artificial escribió código para mover la cámara al ritmo de la música de Clejan. Cada botón charro reúne 1.971 puntos de luz. El alumbrado y el recorrido son una recreación artística de Salamanca.
+Entre las guirnaldas se esconden ocho botones charros. El primero aparece camino del Patio de Escuelas. Cada uno está dibujado con 1.971 puntos de luz.
 
-La película ya se puede ver y compartir en IA para Filmmakers. Allí también se puede girar el modelo de un monumento y comparar, a pantalla dividida, la geometría 3D con el resultado final.
+El vuelo y el alumbrado son una recreación en 3D. Para enlazar los monumentos en un solo plano, Martín acortó las distancias. En las pruebas utilizó 149 fotografías de otros autores disponibles en Wikimedia Commons, datos de relieve y Blender. Con ayuda de inteligencia artificial escribió código para sincronizar la cámara con la música de Clejan.
 
-El estreno en Instagram y YouTube está previsto para el domingo 13 de diciembre a las 20:00, hora peninsular. El calendario de difusión continúa con el reto de los botones el 16, el making of el 18, la comparativa el 21 y una felicitación breve el 24.
+El corto ya puede verse en la web del proyecto junto al vídeo de cómo se hizo y la comparación a pantalla dividida. El estreno en YouTube, Instagram y TikTok será este domingo 13 de diciembre a las 20:00, hora peninsular. En redes, la comparativa llegará el día 14, el reto de los botones el 16, el proceso de creación el 18 y una felicitación breve el 24.
 
 Película y proceso interactivo
 https://www.iaparafilmmakers.es/la-primera-estrella
