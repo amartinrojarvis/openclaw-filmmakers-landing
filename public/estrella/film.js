@@ -25,7 +25,7 @@ const url=$('link[rel=canonical]').href
 all('.share').forEach(el=>el.onclick=async()=>{
  player.pause()
  if(navigator.share){
-  try{await navigator.share({title:'La primera estrella',text:'Que nada apague tu luz. Un vuelo por Salamanca ✨',url});return}
+  try{await navigator.share({title:'La primera estrella',text:'Feliz Navidad desde Salamanca. Que nada apague tu luz. ✨',url});return}
   catch(e){if(e.name==='AbortError')return}
  }
  $('#copy').textContent='Copiar enlace'
@@ -257,3 +257,28 @@ ratio.addEventListener('change',loadShot)
 document.addEventListener('visibilitychange',syncPreview)
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;syncPreview()}).observe($('.hero'))
 motionLabel()
+
+const box=$('#ytbox'),slot=$('#mount'),aspect=$('#aspect')
+function showPiece(link,tall){
+ const id=tall?link.dataset.tall:link.dataset.wide
+ const iframe=document.createElement('iframe')
+ iframe.title=link.querySelector('strong').textContent
+ iframe.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0'
+ iframe.referrerPolicy='strict-origin-when-cross-origin'
+ iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+ iframe.allowFullscreen=true
+ slot.replaceChildren(iframe)
+ $('#openyt').href='https://youtu.be/'+id
+ box.classList.toggle('tall',tall)
+ aspect.hidden=link.dataset.tall===link.dataset.wide
+ aspect.textContent=tall?'Ver horizontal':'Ver vertical'
+ aspect.onclick=()=>showPiece(link,!tall)
+ if(!box.open)box.showModal()
+}
+all('.movie').forEach(link=>link.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return
+ e.preventDefault()
+ showPiece(link,link.dataset.tall===link.dataset.wide||matchMedia('(orientation:portrait)').matches)
+})
+$('#dismiss').onclick=()=>box.close()
+box.onclose=()=>slot.replaceChildren()

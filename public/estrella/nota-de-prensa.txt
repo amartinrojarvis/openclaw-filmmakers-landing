@@ -1,20 +1,26 @@
-SALAMANCA, DICIEMBRE DE 2026    /    NOTA DE PRENSA
+SALAMANCA   /   13 DE DICIEMBRE DE 2026   /   NOTA DE PRENSA
 
-Una estrella cruza el Puente Romano a ras del Tormes y enciende Salamanca a su paso
+Una estrella recorre Salamanca en una felicitación de Navidad de 96 segundos
 
-Alberto Martín firma «La primera estrella», una felicitación navideña de 96 segundos. En un único vuelo virtual, la cámara atraviesa un arco del puente, asciende junto a la Catedral y se acerca a la fachada de la Universidad. Tras bordear la Casa de las Conchas y la Clerecía, baja por la Rúa Mayor hasta una Plaza Mayor a oscuras.
+Alberto Martín convierte el viaje del Tormes a la Plaza Mayor en un vídeo para quienes pasan las fiestas lejos de casa. Entre las guirnaldas se esconden ocho botones charros.
 
-El corto esconde ocho botones charros entre las guirnaldas. Cada uno tiene 1.971 puntos de luz. Cuando la estrella alcanza la Plaza, el árbol se dibuja en el aire. Sobre los tejados queda una última frase, «Que nada apague tu luz».
+La cámara roza el agua del Tormes y atraviesa un arco del Puente Romano. Al otro lado, una estrella ilumina la piedra de la Catedral, pasa por la Universidad y la Casa de las Conchas y baja por la Rúa Mayor. Cuando entra en la Plaza, el árbol todavía está a oscuras.
 
-El trabajo comenzó con una pregunta sobre la cámara. ¿Qué vería una estrella si pudiera entrar en Salamanca desde el río? Para ensayar el recorrido, el autor trabajó con reconstrucciones obtenidas de 149 fotografías, datos LiDAR y escenas de Blender. Con ayuda de IA y código propio ajustó la ruta, las sombras y el encendido de la piedra al ritmo de la música.
+Así empieza «La primera estrella», una felicitación navideña del fotógrafo y realizador Alberto Martín. La película invita a enviársela a la persona con la que uno querría cruzar la Plaza estas fiestas. Termina con cinco palabras. «Que nada apague tu luz».
 
-Las distancias se acortaron para que los monumentos pudieran entrar en un solo plano. El vuelo, el alumbrado y las multitudes son una interpretación artística de la ciudad.
+En este vuelo virtual, Martín ha acercado los monumentos para unirlos en un solo plano. Partió de 149 fotografías, datos de relieve y pruebas en Blender. Con ayuda de inteligencia artificial escribió código para mover la cámara al ritmo de la música de Clejan. Cada botón charro reúne 1.971 puntos de luz. El alumbrado y el recorrido son una recreación artística de Salamanca.
+
+La película ya se puede ver y compartir en IA para Filmmakers. Allí también se puede girar el modelo de un monumento y comparar, a pantalla dividida, la geometría 3D con el resultado final.
+
+El estreno en Instagram y YouTube está previsto para el domingo 13 de diciembre a las 20:00, hora peninsular. El calendario de difusión continúa con el reto de los botones el 16, el making of el 18, la comparativa el 21 y una felicitación breve el 24.
 
 Película y proceso interactivo
 https://www.iaparafilmmakers.es/la-primera-estrella
 
+Sala de prensa, imágenes y extracto sin música
+https://www.iaparafilmmakers.es/la-primera-estrella#prensa
+
+Entrevistas y consultas
 Alberto Martín · @amartinro · alberto@tuvideopromocional.es
 
-Fotogramas de «La primera estrella» · Alberto Martín, IA para Filmmakers · Recreación 3D. Mantener la atribución y el enlace a fuentes, licencias y créditos en https://www.iaparafilmmakers.es/la-primera-estrella#prensa
-
-Música del corto «Lutier’s Carol (Instrumental)», de Clejan. Para ilustrar la noticia se facilita un extracto sin música. El enlace a la película permite compartirla con su sonido original.
+Fotogramas de «La primera estrella» © Alberto Martín. Recreación en 3D. Mantener el crédito y el enlace a las fuentes. Para compartir la película con música, utilizar el enlace original.

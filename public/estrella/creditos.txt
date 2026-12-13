@@ -1,3 +1,52 @@
+Del modelo a la película · 96 segundos · Pantalla dividida en vertical y apaisado
+LA PRIMERA ESTRELLA  ·  EL VUELO POR DENTRO
+Alberto Martín · @amartinro · IA para Filmmakers
+Tercera edición del 13 de diciembre de 2026
+
+Cómo se hizo V3 · 72 segundos · Vertical y apaisado
+
+Se han usado las mallas del rodaje virtual y las matrices originales de la cámara en ambos encuadres. La vista técnica simplifica la densidad de aristas para distinguirlas en pantalla. El suelo tiene una retícula de referencia. Los personajes conservan los movimientos del vuelo. Los destellos de la transición, el barrido estéreo y los sonidos de cristal se diseñaron para esta edición. Los planos de estudio y los primeros ensayos proceden del mismo proyecto.
+
+La disposición de la ciudad y la iluminación son interpretaciones artísticas. Se acortaron las distancias para unir los monumentos en una sola toma. Las 149 fotografías corresponden al conjunto de ocho pruebas de calibración. Los 1.002.838 triángulos se refieren al modelo completo de la Universidad antes de simplificar su visualización. Los 5.184.000 puntos de luz corresponden a las muestras 3D del sistema de iluminación de las fachadas. Las 4.764 figuras corresponden al grupo de la Rúa y la Plaza.
+
+Turismo de Salamanca describe más de trescientas conchas en la fachada de la Casa de las Conchas. El modelo recrea 278, estimadas en las fotografías.
+https://www.salamanca.es/que-ver/monumentos/casa-de-las-conchas
+
+Los créditos que siguen documentan los materiales originales y las versiones anteriores.
+
+LA PRIMERA ESTRELLA  ·  PIEZAS DE ACOMPAÑAMIENTO
+Alberto Martín · @amartinro · IA para Filmmakers
+
+Tráiler de 32 s, teaser de 12 s y «Cómo se hizo» de 72 s. Los tres montajes combinan imágenes del corto con nuevas ediciones de la música y el sonido. «Cómo se hizo» incorpora ensayos del proyecto y tres animaciones de estudio. Una revela la malla de la Universidad. Otra dibuja sobre la escena 3D las 4.800 posiciones de cámara del vuelo, con el tiempo comprimido. La última ensambla las 1.971 luces de uno de los ocho botones charros. La escena representa la disposición virtual de los edificios, con distancias adaptadas para la película.
+
+FOTOGRAFÍAS Y CAPAS DE GEOMETRÍA  ·  WIKIMEDIA COMMONS
+En las vistas de la Clerecía se combinan recortes de las fotografías, estimaciones multivista de profundidad y superposiciones de la geometría. Las adaptaciones conservan la licencia indicada para cada imagen.
+
+Portada de la Clerecía · Tor050
+«Pontifical University of Salamanca 11» · لا روسا · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Pontifical_University_of_Salamanca_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Torres de la Clerecía · Coe061
+«Salamanca University, Salamanca (50382731747)» · Hugh Llewelyn · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Salamanca_University%2C_Salamanca_%2850382731747%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Universidad · Textura rectificada y adaptada al relieve, al color y a la luz del plano.
+«Salamanca - Universidad (2)» · Josep Maria Viñolas Esteva · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Salamanca_-_Universidad_%282%29.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+MÚSICA Y SONIDO
+«Lutier’s Carol (Instrumental)», de Clejan. En «Cómo se hizo» se añaden fragmentos de «El pulso de la piedra», con muestras de Sonatina Symphonic Orchestra de Mattias Westlund y colaboradores, edición de Peter Eastman (CC Sampling Plus 1.0), y de VSCO 2 Community Edition y Versilian Community Sample Library, de Versilian Studios (CC0 1.0). Se han seleccionado, transpuesto y mezclado las muestras para el arreglo.
+https://github.com/peastman/sso#license
+https://creativecommons.org/licenses/sampling+/1.0/
+
+El agua, el tráfico y la ovación se recrearon con grabaciones de Dsw4, Sounds of Changes (Fredrik Johansson), Luk y fxcv. El inventario original que sigue recoge las atribuciones y licencias de cada grabación.
+
+
+CRÉDITOS ÍNTEGROS DE LA PELÍCULA
+
 LA PRIMERA ESTRELLA  ·  SALAMANCA 2026
 Idea y dirección de Alberto Martín · @amartinro · IA para Filmmakers
 https://www.iaparafilmmakers.es/la-primera-estrella
@@ -619,7 +668,7 @@ Se adaptó la geometría y la textura de las alas de la fachada norte para prolo
 
 PÚBLICO DE INVIERNO · REVISIÓN 6
 
-Las 4.764 figuras conservan los centros, alturas nominales, orientaciones de partida y semillas de Continuo/Gente/reparto.csv, copiado sin cambios. Hay 264 personas en la Rúa Mayor y 4.500 en la Plaza Mayor. Se mantienen los 321 teléfonos y las 507 personas de menor estatura. La población es ficticia. Las voces y los aplausos del montaje proceden de grabaciones de archivo.
+Los 5.184.000 puntos de luz corresponden a las muestras 3D del sistema de iluminación de las fachadas. Las 4.764 figuras conservan los centros, alturas nominales, orientaciones de partida y semillas de Continuo/Gente/reparto.csv, copiado sin cambios. Hay 264 personas en la Rúa Mayor y 4.500 en la Plaza Mayor. Se mantienen los 321 teléfonos y las 507 personas de menor estatura. La población es ficticia. Las voces y los aplausos del montaje proceden de grabaciones de archivo.
 
 La malla de reposo contiene 1.555.726 vértices y 2.798.248 triángulos. El detalle se decide por la altura proyectada de cada figura en la trayectoria de cámara de la revisión 6. Hay cuatro niveles. La geometría cercana incluye capas de ropa, bufandas, gorros, peinados, mochilas, puños, guantes, calzado y rasgos faciales. Los ojos, párpados, gafas, labios y tejidos se resuelven con coordenadas locales en el pase de imagen.
 
