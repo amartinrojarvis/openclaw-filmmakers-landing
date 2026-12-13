@@ -9,7 +9,17 @@ function play(t,vertical){
  portrait=vertical
  $('#switch').textContent=vertical?'Ver horizontal':'Ver vertical'
  player.poster=media+(portrait?'arbol':'plaza')+'.webp'
- player.src=media+(portrait?'vertical':'pelicula')+'.mp4'
+ const light=navigator.connection?.saveData||['slow-2g','2g','3g'].includes(navigator.connection?.effectiveType)
+ const standard=media+(portrait?'vertical':'pelicula')+'.mp4'
+ const high=media+(portrait?'cine06':'cine01')+'.mp4'
+ player.onerror=()=>{
+  if(player.getAttribute('src')===high&&film.open){
+   player.src=standard
+   player.currentTime=t
+   player.play().catch(()=>{})
+  }
+ }
+ player.src=light?standard:high
  if(!film.open){player.muted=true;film.showModal();syncLoops()}
  preview.pause()
  player.currentTime=t
@@ -319,7 +329,10 @@ function syncLoop(item){
  stop.setAttribute('aria-label',(item.paused?'Reanudar ':'Pausar ')+link.querySelector('strong').textContent)
  stop.querySelector('use').setAttribute('href',item.paused?'#play':'#pause')
  if(!run){video.pause();return}
- if(!video.hasAttribute('src'))video.src=media+'b'+item.id+'.mp4'
+ if(!video.hasAttribute('src')){
+  const large=link.clientWidth*devicePixelRatio>960&&!navigator.connection?.saveData&&['02','03'].includes(item.id)
+  video.src=media+(large?'cine':'b')+item.id+'.mp4'
+ }
  video.muted=true
  video.play().catch(e=>{if(e.name!=='AbortError'&&!item.paused){item.paused=true;syncLoop(item)}})
 }
