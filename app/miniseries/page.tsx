@@ -1,3 +1,4 @@
+import { Series } from './Series';
 import type { Metadata } from 'next';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { PageLayout } from '@/components/PageLayout';
@@ -58,17 +59,10 @@ export default function MiniseriesPage() {
       </section>
       <section className="bg-[#f2eee5] px-5 py-16 text-[#171612] sm:px-8 sm:py-24 lg:px-12" id="ejemplo">
         <div className="mx-auto max-w-[90rem]">
-          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-[#b43414]">Caso práctico · Avance en imágenes</p>
+          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-[#b43414]">Caso práctico · 5 capítulos</p>
           <h2 className="mt-5 text-5xl font-black leading-[.94] tracking-[-0.065em] sm:text-7xl">Fuera de plano</h2>
-          <p className="mt-6 max-w-3xl text-lg leading-8">Para mi propia serie me convertí en personaje junto a mi perro, Bossito. Una foto imposible me dio el hilo de cinco capítulos. Fíjate en lo que hace cada uno.</p>
-          <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
-            {chapters.map(([name, lesson, text], i) => <article key={name}>
-              <img src={`/miniseries/0${i + 1}.webp`} alt={`Escena de ${name}`} loading="lazy" width="810" height="1440" className="aspect-[4/3] w-full object-cover sm:aspect-[4/5]"/>
-              <p className="mt-4 font-mono text-[10px] font-bold uppercase tracking-[0.09em] text-[#b43414]">0{i+1} / {name}</p>
-              <h3 className="mt-3 text-2xl font-black leading-tight tracking-[-0.045em]">{lesson}</h3>
-              <p className="mt-3 text-base leading-6 text-[#171612]/75">{text}</p>
-            </article>)}
-          </div>
+          <p className="mt-6 max-w-3xl text-lg leading-8">Para mi propia serie me convertí en personaje junto a mi perro, Bossito. Una foto imposible me dio el hilo de cinco capítulos. Elige un capítulo para ver cómo funciona cada recurso narrativo.</p>
+          <Series chapters={chapters}/>
         </div>
       </section>
       <section className="px-5 py-16 sm:px-8 sm:py-24 lg:px-12">

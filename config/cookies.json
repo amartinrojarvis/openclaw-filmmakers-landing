@@ -1,6 +1,6 @@
 {
   "title": "Tus datos, tu decisión",
-  "description": "Las cookies necesarias mantienen la web y el pago seguros. Google Analytics y Meta permanecen bloqueados hasta que decidas activarlos.",
+  "description": "Las cookies necesarias mantienen la web y el pago seguros. Google Analytics, Meta y YouTube permanecen bloqueados hasta que decidas activarlos.",
   "privacyLink": "/privacidad",
   "cookiesLink": "/cookies",
   "categories": [
@@ -19,7 +19,7 @@
     {
       "id": "marketing",
       "name": "Marketing",
-      "description": "Meta Pixel para medir campañas y crear audiencias. Bloqueado por defecto.",
+      "description": "Meta Pixel para medir campañas y reproductores de YouTube para ver vídeos. Bloqueados por defecto.",
       "required": false
     }
   ]
