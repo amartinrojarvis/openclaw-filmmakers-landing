@@ -289,6 +289,7 @@ function Navigation({ remainingSlots }: { remainingSlots: number | null }) {
     ['#encaje', 'Para qué sirve'],
     ['#metodo', 'El método'],
     ['#proyectos', 'Experiencia'],
+    ['/miniseries', 'Miniseries'],
     ['/amspace', 'AMSpace'],
     ['#sesion', 'Reservar'],
   ];
@@ -296,30 +297,30 @@ function Navigation({ remainingSlots }: { remainingSlots: number | null }) {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-[#f2eee5]/15 bg-[#171612]/95 backdrop-blur-md">
       <nav className="mx-auto flex min-h-16 max-w-[90rem] items-center justify-between px-5 sm:px-8 lg:px-12" aria-label="Navegación principal">
-        <Link href="/" className="flex items-baseline gap-2" aria-label="IA para Filmmakers, inicio">
+        <Link href="/" className="flex items-baseline gap-2 xl:flex-col xl:gap-0 xl:whitespace-nowrap" aria-label="IA para Filmmakers, inicio">
           <span className="text-base font-black uppercase tracking-[-0.03em] text-[#f2eee5]">IA para Filmmakers</span>
           <span className="hidden font-mono text-[9px] uppercase tracking-[0.18em] text-[#ff5a2a] sm:block">por Alberto Martín</span>
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-4 xl:flex 2xl:gap-6">
           {links.map(([href, label]) => (
-            <a key={href} href={href} className="text-xs font-bold uppercase tracking-[0.1em] text-[#f2eee5]/55 transition-colors hover:text-[#ff5a2a]">
+            <a key={href} href={href} className="whitespace-nowrap text-[11px] font-bold uppercase tracking-[0.065em] text-[#f2eee5]/70 2xl:text-xs transition-colors hover:text-[#ff5a2a]">
               {label}
             </a>
           ))}
         </div>
 
-        <a href="#sesion" className="hidden border-l border-[#f2eee5]/15 pl-8 text-xs font-extrabold uppercase tracking-[0.1em] text-[#f2eee5] hover:text-[#ff5a2a] md:block">
+        <a href="#sesion" className="hidden border-l border-[#f2eee5]/15 pl-5 text-xs font-extrabold uppercase tracking-[0.1em] text-[#f2eee5] hover:text-[#ff5a2a] xl:block">
           <AvailabilityDisplay remainingSlots={remainingSlots} />
         </a>
 
-        <button type="button" onClick={() => setOpen(!open)} className="grid h-11 w-11 cursor-pointer place-items-center border border-[#f2eee5]/20 text-[#f2eee5] md:hidden" aria-expanded={open} aria-label={open ? 'Cerrar menú' : 'Abrir menú'}>
+        <button type="button" onClick={() => setOpen(!open)} className="grid h-11 w-11 cursor-pointer place-items-center border border-[#f2eee5]/20 text-[#f2eee5] xl:hidden" aria-expanded={open} aria-label={open ? 'Cerrar menú' : 'Abrir menú'}>
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </nav>
 
       {open && (
-        <div className="border-t border-[#f2eee5]/15 bg-[#171612] px-5 py-4 md:hidden">
+        <div className="border-t border-[#f2eee5]/15 max-h-[calc(100dvh-4.1rem)] overflow-y-auto bg-[#171612] px-5 py-4 xl:hidden">
           {links.map(([href, label]) => (
             <a key={href} href={href} onClick={() => setOpen(false)} className="flex border-b border-[#f2eee5]/10 py-4 text-sm font-bold uppercase tracking-[0.08em] text-[#f2eee5] last:border-0">
               {label}
@@ -871,6 +872,7 @@ export function SessionLanding({ remainingSlots }: { remainingSlots: number | nu
             <p className="mt-2 text-sm text-[#f2eee5]/40">Herramientas de IA pensadas desde el trabajo audiovisual.</p>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-bold uppercase tracking-[0.08em] text-[#f2eee5]/50">
+            <Link href="/miniseries" className="hover:text-[#ff5a2a]">Crear miniseries con IA</Link>
             <Link href="/contacto" className="hover:text-[#ff5a2a]">Contacto</Link>
             <Link href="/condiciones" className="hover:text-[#ff5a2a]">Condiciones</Link>
             <Link href="/privacidad" className="hover:text-[#ff5a2a]">Privacidad</Link>
